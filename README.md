@@ -28,8 +28,8 @@ whether it works in another. Some transfers paid off, some did not; both are rec
 
 **How it works.** Every 16x16 block is predicted either from pixels already decoded in the same frame or from the
 previous frame shifted by a half-pixel motion vector; what the prediction misses goes to an adaptive entropy coder.
-Bitstream 3 keeps those decisions but lays the residuals out so that eight picture rows decode together in one AVX2
-register, with probability tables fixed per frame.
+Bitstream 3 keeps those decisions but lays the residuals out so that eight picture rows decode together in one
+vector register (AVX2 on x86, NEON on ARM), with probability tables fixed per frame.
 
 **Measured** — 14 clips (5 Xiph 8-bit, 9 AOM 10-bit), 1080p, 60 frames, three GitHub servers, every decode
 bit-exact; totals on an Intel Xeon 6975P, 8-bit / 10-bit:
@@ -39,13 +39,14 @@ bit-exact; totals on an Intel Xeon 6975P, 8-bit / 10-bit:
 | x264 lossless, veryslow | 4.8 % / 7.0 % | dcxv needs 4.5-6.2x less | dcxv bitstream 3: 51-53 frames/s; x264 6-10 |
 | x265 lossless | 11.3 % / 9.5 % | dcxv needs 4.1-5.3x less | x265 9-10 frames/s |
 | FFV1 | 13.4 % / 9.5 % | **FFV1 needs 2-3x less** | FFV1 8-9 frames/s |
-| x264 lossless, ultrafast | 24.1 % / 26.8 % | **x264 needs 8-10x less** | x264 35-37 frames/s: dcxv faster on 14 of 14 clips on Intel, 9 of 14 on AMD, **0 of 14 on ARM** |
+| x264 lossless, ultrafast | 24.1 % / 26.8 % | **x264 needs 8-10x less** | x264 35-37 frames/s: dcxv faster on 14 of 14 clips on Intel, 9 of 14 on AMD, 10 of 14 on an ARM Neoverse-N2 |
 
 Also against AV1 (libaom, SVT) and VP9 lossless: 9.6-16.6 % and 13.0 % bigger than dcxv (10 clips, 8 frames each,
 measured on a laptop).
 
-**Where it loses.** FFV1 and x264's fast presets encode faster. On ARM there is no vector decoder yet, so bitstream 3
-runs at half the speed of x264 ultrafast. Bitstream 3 costs +0.5 % (60 frames) to +1 % (whole clips) against
+**Where it loses.** FFV1 and x264's fast presets encode faster. On ARM the NEON decoder is measured on one core only
+(Neoverse-N2), where x264 ultrafast still decodes faster on 4 of 14 clips; on Apple silicon the default is the scalar
+decoder, because the NEON one has never run there. Bitstream 3 costs +0.5 % (60 frames) to +1 % (whole clips) against
 bitstream 2. On noisy camera footage dcxv is already within 1-2.5 % of the measured noise floor, so no lossless coder
 has much left to find there.
 
@@ -106,7 +107,8 @@ inside the archive, ggufpacker (published 2026-07, which first had the "store a 
 1 point smaller than mlcodec's frozen format on its own showcase repository. Lossless activations and KV caches stop
 near 1.5x for every coder tried.
 
-Repository: [mlcodec](https://github.com/sofffik/mlcodec).
+Repository: [mlcodec](https://github.com/sofffik/mlcodec). On PyPI: `pip install mlcodec` (a source distribution; pip
+compiles the C libraries).
 
 ---
 
