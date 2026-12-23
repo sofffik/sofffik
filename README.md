@@ -1,26 +1,31 @@
 # Sofia
 
-**I build models, data systems and the tools behind them.** I have worked in data and operations research for 25 years, as a
-statistician, a machine learning lead, a head of data and an architect. My open projects are lossless compression and
-memory-efficient training, written in C, Python and CUDA. I am also a mother of four.
+**I design and build data and AI systems, from the mathematics to the working product.** I have worked in data and
+operations research for 25 years, as a statistician, a machine learning lead, a head of data and an architect. I am also a
+mother of four.
 
-## Models
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./idea-dark.svg">
+  <img src="./idea-light.svg" width="880" alt="The common idea of the projects: predict what is already known and keep only the difference. Prediction plus difference gives the original data, bit for bit. mlcodec predicts from the base model or the previous checkpoint, mlcodec-replay from the optimizer arithmetic, ffmpeg-dcx from the previous frame, earlier samples and nearby values; dsc-core computes a shared prompt once.">
+</picture>
+
+## What I work on
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./models-dark.svg">
   <img src="./models-light.svg" width="880" alt="Four small animations of kinds of models: a line fitted to noisy data, the shortest route through points, points sorted into groups, and a neural network whose error falls during training.">
 </picture>
 
-- **For business:** fraud detection, customer segmentation, recommendations, churn and lifetime value, anomaly detection.
-- **Language models:** a 124M-parameter model trained from scratch on a laptop GPU with 6 GB, 936 million tokens so far.
-- **Research:** statistical earthquake prediction, for my MSc in Applied Statistics.
-
-## The idea behind the projects
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./idea-dark.svg">
-  <img src="./idea-light.svg" width="880" alt="The common idea of the projects: predict what is already known and keep only the difference. Prediction plus difference gives the original data, bit for bit. mlcodec predicts from the base model or the previous checkpoint, mlcodec-replay from the optimizer arithmetic, ffmpeg-dcx from the previous frame, earlier samples and nearby values; dsc-core computes a shared prompt once.">
-</picture>
+- **Video and games:** quality and fraud checks for recorded gameplay, time alignment of recordings from several players, and
+  a web game engine whose sessions become datasets with exact depth and labels.
+- **Neural networks:** research on a video world model that follows the player's actions; a 124M-parameter language model
+  trained from scratch on a laptop GPU.
+- **Data platforms:** warehouses, metric definitions, and an AI analyst whose answers are checked by code before anyone sees them.
+- **AI agents:** triage of security alerts, where language models may raise an alarm but never close one; teams of coding agents.
+- **Mathematics and signals:** exact laws hidden in numeric data, the sign problem of quantum chemistry, faults in spacecraft
+  telemetry, statistical earthquake prediction.
+- **Business models:** fraud, segmentation, recommendations, churn and lifetime value.
+- **Compression and training:** the open projects below.
 
 ## Projects
 
@@ -45,6 +50,14 @@ The repositories whose names end in `-runner` only run automated benchmarks.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./replay-dark.svg">
   <img src="./replay-light.svg" width="880" alt="mlcodec-replay keeps one full copy and a small file for every training step. To go back to step 5 it starts from the full copy and repeats steps 1 to 5; the result is the same bit for bit. A full copy takes 12 bytes per parameter, a step 0.92.">
+</picture>
+
+**Example with mlcodec-replay.** This is a real run. The learning rate is set 100 times too high after step 110 and the training
+breaks. Replay goes back to step 100, where the weights and the optimizer are the same bit for bit, and a new branch trains on.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./go-back-dark.svg">
+  <img src="./go-back-light.svg" width="880" alt="Animation of a real run in four steps: train as usual with run.record(); after step 110 training breaks; run.restore(100) goes back; run.branch trains on with the old learning rate.">
 </picture>
 
 <picture>
