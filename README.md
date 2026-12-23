@@ -72,12 +72,18 @@ description of the predictor.
 
 ## How they work
 
+### mlcodec
+
+**1. GGUF repositories.** A repository often holds many quantised versions of one model. mlcodec starts from the original float
+weights, repeats the quantisation of llama.cpp and stores only what differs. Every file is rebuilt bit for bit; the original
+weights are needed for that.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./mlcodec-dark.svg">
-  <img src="./mlcodec-light.svg" width="880" alt="109 GB of public GGUF repositories: Hugging Face Xet stores 81.3 percent, mlcodec 14.6 percent, given the original float weights.">
+  <img src="./mlcodec-light.svg" width="880" alt="A GGUF repository holds many quantised versions of one model. mlcodec starts from the original float weights, repeats the quantisation of llama.cpp and stores only what differs, so every file is rebuilt bit for bit. 11 public repositories, 109 GB: 14.6 percent of the original size with mlcodec, 81.3 percent with Hugging Face Xet.">
 </picture>
 
-**mlcodec for training checkpoints.** Training saves the whole model again and again, although it changes little between two saves.
+**2. Training checkpoints.** Training saves the whole model again and again, although it changes little between two saves.
 mlcodec treats checkpoints like the frames of a film: the first is kept in full, and each next one is stored as its difference
 from the one before. The weights and the optimizer state come back bit for bit.
 
@@ -92,6 +98,8 @@ from the one before. The weights and the optimizer state come back bit for bit.
   (Pythia-70m).
 - To open a checkpoint you need the one it was stored against.
 
+### mlcodec-replay
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./replay-dark.svg">
   <img src="./replay-light.svg" width="880" alt="mlcodec-replay keeps one full copy and a small file for every training step. To go back to step 5 it starts from the full copy and repeats steps 1 to 5; the result is the same bit for bit. A full copy takes 12 bytes per parameter, a step 0.92.">
@@ -104,6 +112,8 @@ breaks. Replay goes back to step 100, where the weights and the optimizer are th
   <source media="(prefers-color-scheme: dark)" srcset="./go-back-dark.svg">
   <img src="./go-back-light.svg" width="880" alt="Animation of a real run in four steps: train as usual with run.record(); after step 110 training breaks; run.restore(100) goes back; run.branch trains on with the old learning rate.">
 </picture>
+
+### dsc-core
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./dsc-core-dark.svg">
