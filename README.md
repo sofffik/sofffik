@@ -286,6 +286,24 @@ breaks. Replay goes back to step 100, where the weights and the optimizer are th
   <img src="./go-back-light.svg" width="880" alt="Animation of a real run in four steps: train as usual with run.record(); after step 110 training breaks; run.restore(100) goes back; run.branch trains on with the old learning rate.">
 </picture>
 
+### mlcodec-auto
+
+A table often comes without a description: some of its columns were computed from others, and nobody wrote the formulas down.
+mlcodec-auto finds such formulas from the numbers alone. A printed number is an interval (`43.1` means 43.05 to 43.15), and the
+program asks which formulas can be exactly true within these intervals. Every formula must earn more evidence than the search
+for it has cost.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./auto-dark.svg">
+  <img src="./auto-light.svg" width="880" alt="Animation: mlcodec-auto tries formulas on the orbits of 892 asteroids. A straight line agrees with 149 rows, a square root with 10, and a = per_y^(2/3), Kepler's third law, with all 892.">
+</picture>
+
+- **Tables it had never seen:** 52 of 89 documented formulas named on 14 tables; the published tools Virtual and TaCLe named
+  16 and 13. The first such test, before repairs, gave 31 of 118.
+- **False formulas:** 7 in 6,361 random tables made to hold no exact formula, and 6 in 2,240 tables that an independent reviewer
+  made to break it.
+- On spreadsheets Auto-Relate, a tool made for them, reports more formulas found.
+
 ### dsc-core
 
 <picture>
