@@ -1,7 +1,6 @@
 # Sofia
 
-**I design and build data and AI systems, from the mathematics to the working product.**  25 years in DATA END TO END . I am also a
-mother of four.
+**I design and build data and AI systems, from the mathematics to the working product.** 25 years in data, end to end. I am also a mother of four.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./idea-dark.svg">
