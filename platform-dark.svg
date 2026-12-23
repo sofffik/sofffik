@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="514" viewBox="0 0 880 514" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img" aria-label="Data and AI platform. Sources: product events, payments, marketing channels. They are loaded into a data lake and a data warehouse. A semantic layer defines metrics, joins and business rules. Analytics cover cohorts, lifetime value, attribution and anomalies. Language model agents find the right definitions with retrieval, write the query, a guard checks it, and the answer is checked. Results reach people through BI dashboards, reports and alerts, a chat, and Claude for the whole company. Quality checks run on every layer."><style>@media (prefers-reduced-motion:no-preference){@keyframes a1{0%,5%{opacity:1}7%,14.0%{opacity:0.15}17.0%,100%{opacity:1}}.a1{animation:a1 14s infinite;}@keyframes a2{0%,5%{opacity:1}7%,17.0%{opacity:0.15}20.0%,100%{opacity:1}}.a2{animation:a2 14s infinite;}@keyframes a3{0%,5%{opacity:1}7%,20.0%{opacity:0.15}23.0%,100%{opacity:1}}.a3{animation:a3 14s infinite;}@keyframes a4{0%,5%{opacity:1}7%,23.0%{opacity:0.15}26.0%,100%{opacity:1}}.a4{animation:a4 14s infinite;}@keyframes a5{0%,5%{opacity:1}7%,22.0%{opacity:0.15}25.0%,100%{opacity:1}}.a5{animation:a5 14s infinite;}@keyframes a6{0%,5%{opacity:1}7%,25.0%{opacity:0.15}28.0%,100%{opacity:1}}.a6{animation:a6 14s infinite;}@keyframes a7{0%,5%{opacity:1}7%,28.0%{opacity:0.15}31.0%,100%{opacity:1}}.a7{animation:a7 14s infinite;}@keyframes a8{0%,5%{opacity:1}7%,31.0%{opacity:0.15}34.0%,100%{opacity:1}}.a8{animation:a8 14s infinite;}@keyframes a9{0%,5%{opacity:1}7%,34.0%{opacity:0.15}37.0%,100%{opacity:1}}.a9{animation:a9 14s infinite;}@keyframes a10{0%,6.0%{opacity:0;transform:translate(0,0)}6.4%{opacity:1;transform:translate(0.0px,0.0px)}11.1%{opacity:1;transform:translate(217.3px,0.0px)}15.7%{opacity:1;transform:translate(434.7px,0.0px)}20.4%{opacity:1;transform:translate(434.7px,-54.0px)}21.4%,100%{opacity:0;transform:translate(434.7px,-54.0px)}}.a10{animation:a10 14s infinite;}@keyframes a11{0%,22.0%{opacity:0;transform:translate(0,0)}22.4%{opacity:1;transform:translate(0.0px,0.0px)}26.4%{opacity:1;transform:translate(0.0px,-15.0px)}27.4%,100%{opacity:0;transform:translate(0.0px,-15.0px)}}.a11{animation:a11 14s infinite;}@keyframes a12{0%,34.0%{opacity:0;transform:translate(0,0)}34.4%{opacity:1;transform:translate(0.0px,0.0px)}39.9%{opacity:1;transform:translate(0.0px,-58.0px)}45.4%{opacity:1;transform:translate(125.0px,-58.0px)}50.9%{opacity:1;transform:translate(250.0px,-58.0px)}56.4%{opacity:1;transform:translate(385.0px,-58.0px)}57.4%,100%{opacity:0;transform:translate(385.0px,-58.0px)}}.a12{animation:a12 14s infinite;}@keyframes a13{0%,60.0%{opacity:0;transform:translate(0,0)}60.4%{opacity:1;transform:translate(0.0px,0.0px)}66.4%{opacity:1;transform:translate(0.0px,-18.0px)}67.4%,100%{opacity:0;transform:translate(0.0px,-18.0px)}}.a13{animation:a13 14s infinite;}@keyframes a14{0%,61.0%{opacity:0;transform:translate(0,0)}61.4%{opacity:1;transform:translate(0.0px,0.0px)}67.4%{opacity:1;transform:translate(0.0px,-18.0px)}68.4%,100%{opacity:0;transform:translate(0.0px,-18.0px)}}.a14{animation:a14 14s infinite;}@keyframes a15{0%,62.0%{opacity:0;transform:translate(0,0)}62.4%{opacity:1;transform:translate(0.0px,0.0px)}68.4%{opacity:1;transform:translate(0.0px,-18.0px)}69.4%,100%{opacity:0;transform:translate(0.0px,-18.0px)}}.a15{animation:a15 14s infinite;}@keyframes a16{0%,63.0%{opacity:0;transform:translate(0,0)}63.4%{opacity:1;transform:translate(0.0px,0.0px)}69.4%{opacity:1;transform:translate(0.0px,-18.0px)}70.4%,100%{opacity:0;transform:translate(0.0px,-18.0px)}}.a16{animation:a16 14s infinite;}@keyframes a17{0%,5%{opacity:1}7%,20.0%{opacity:0}23.0%,100%{opacity:1}}.a17{animation:a17 14s infinite;}@keyframes a18{0%,5%{opacity:1}7%,27.0%{opacity:0}30.0%,100%{opacity:1}}.a18{animation:a18 14s infinite;}@keyframes a19{0%,5%{opacity:1}7%,34.0%{opacity:0}37.0%,100%{opacity:1}}.a19{animation:a19 14s infinite;}@keyframes a20{0%,5%{opacity:1}7%,41.0%{opacity:0}44.0%,100%{opacity:1}}.a20{animation:a20 14s infinite;}@keyframes a21{0%,5%{opacity:1}7%,48.0%{opacity:0}51.0%,100%{opacity:1}}.a21{animation:a21 14s infinite;}@keyframes a22{0%,5%{opacity:1}7%,55.0%{opacity:0}58.0%,100%{opacity:1}}.a22{animation:a22 14s infinite;}@keyframes a23{0%,5%{opacity:1}7%,62.0%{opacity:0}65.0%,100%{opacity:1}}.a23{animation:a23 14s infinite;}}</style>
+<rect x=".5" y=".5" width="879" height="513" rx="10" fill="#0d1117" stroke="#3d444d"/>
+<text x="24" y="34" font-size="17" font-weight="600" text-anchor="start" fill="#f0f6fc">Data and AI platform</text>
+<rect x="24.0" y="52.0" width="151.0" height="54.0" rx="8" fill="#0c2d52" stroke="#4493f8"/>
+<text x="99.5" y="75.0" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">BI dashboards</text>
+<text x="99.5" y="94.0" font-size="13" font-weight="400" text-anchor="middle" fill="#9198a1">one set of numbers</text>
+<rect x="187.0" y="52.0" width="151.0" height="54.0" rx="8" fill="#0c2d52" stroke="#4493f8"/>
+<text x="262.5" y="75.0" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">Reports, alerts</text>
+<text x="262.5" y="94.0" font-size="13" font-weight="400" text-anchor="middle" fill="#9198a1">every day</text>
+<rect x="350.0" y="52.0" width="151.0" height="54.0" rx="8" fill="#0c2d52" stroke="#4493f8"/>
+<text x="425.5" y="75.0" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">Chat</text>
+<text x="425.5" y="94.0" font-size="13" font-weight="400" text-anchor="middle" fill="#9198a1">investigates</text>
+<rect x="513.0" y="52.0" width="151.0" height="54.0" rx="8" fill="#0c2d52" stroke="#4493f8"/>
+<text x="588.5" y="75.0" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">Claude</text>
+<text x="588.5" y="94.0" font-size="13" font-weight="400" text-anchor="middle" fill="#9198a1">whole company</text>
+<rect x="24.0" y="126.0" width="640.0" height="96.0" rx="8" fill="#0d1117" stroke="#db6d28"/>
+<text x="38" y="147" font-size="15" font-weight="600" text-anchor="start" fill="#f0f6fc">LLM agents</text>
+<rect x="38.0" y="160.0" width="92.0" height="46.0" rx="7" fill="#151b23" stroke="#9198a1"/>
+<text x="84.0" y="188" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">Route</text>
+<path d="M133 183L149 183" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M141.3 187.6L149 183L141.3 178.4" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="153.0" y="160.0" width="92.0" height="46.0" rx="7" fill="#151b23" stroke="#db6d28"/>
+<text x="199.0" y="188" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">RAG</text>
+<path d="M248 183L264 183" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M256.3 187.6L264 183L256.3 178.4" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="268.0" y="160.0" width="112.0" height="46.0" rx="7" fill="#151b23" stroke="#9198a1"/>
+<text x="324.0" y="188" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">Write SQL</text>
+<path d="M383 183L399 183" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M391.3 187.6L399 183L391.3 178.4" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="403.0" y="160.0" width="92.0" height="46.0" rx="7" fill="#151b23" stroke="#db6d28"/>
+<text x="449.0" y="188" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">Guard</text>
+<path d="M498 183L514 183" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M506.3 187.6L514 183L506.3 178.4" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="518.0" y="160.0" width="132.0" height="46.0" rx="7" fill="#151b23" stroke="#9198a1"/>
+<text x="584.0" y="188" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">Check answer</text>
+<rect x="24.0" y="242.0" width="640.0" height="72.0" rx="8" fill="#12361f" stroke="#3fb950"/>
+<text x="38" y="264" font-size="15" font-weight="600" text-anchor="start" fill="#f0f6fc">Semantic layer</text>
+<rect class="a1" x="38.0" y="276.0" width="73.0" height="26.0" rx="13" fill="#0d1117" stroke="#3fb950"/>
+<text class="a1" x="74.5" y="294" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">metrics</text>
+<rect class="a2" x="120.0" y="276.0" width="59.0" height="26.0" rx="13" fill="#0d1117" stroke="#3fb950"/>
+<text class="a2" x="149.5" y="294" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">joins</text>
+<rect class="a3" x="188.0" y="276.0" width="122.0" height="26.0" rx="13" fill="#0d1117" stroke="#3fb950"/>
+<text class="a3" x="249.0" y="294" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">business rules</text>
+<rect class="a4" x="319.0" y="276.0" width="143.0" height="26.0" rx="13" fill="#0d1117" stroke="#3fb950"/>
+<text class="a4" x="390.5" y="294" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">known data faults</text>
+<rect x="24.0" y="330.0" width="640.0" height="72.0" rx="8" fill="#151b23" stroke="#9198a1"/>
+<text x="38" y="352" font-size="15" font-weight="600" text-anchor="start" fill="#f0f6fc">Analytics and models</text>
+<rect class="a5" x="38.0" y="364.0" width="73.0" height="26.0" rx="13" fill="#0d1117" stroke="#9198a1"/>
+<text class="a5" x="74.5" y="382" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">cohorts</text>
+<rect class="a6" x="120.0" y="364.0" width="122.0" height="26.0" rx="13" fill="#0d1117" stroke="#9198a1"/>
+<text class="a6" x="181.0" y="382" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">lifetime value</text>
+<rect class="a7" x="251.0" y="364.0" width="101.0" height="26.0" rx="13" fill="#0d1117" stroke="#9198a1"/>
+<text class="a7" x="301.5" y="382" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">attribution</text>
+<rect class="a8" x="361.0" y="364.0" width="87.0" height="26.0" rx="13" fill="#0d1117" stroke="#9198a1"/>
+<text class="a8" x="404.5" y="382" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">anomalies</text>
+<rect class="a9" x="457.0" y="364.0" width="122.0" height="26.0" rx="13" fill="#0d1117" stroke="#9198a1"/>
+<text class="a9" x="518.0" y="382" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">incrementality</text>
+<rect x="24.0" y="428.0" width="205.3" height="62.0" rx="8" fill="#151b23" stroke="#9198a1"/>
+<text x="126.66666666666667" y="455.0" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">Sources</text>
+<text x="126.66666666666667" y="474.0" font-size="13" font-weight="400" text-anchor="middle" fill="#9198a1">product, payments, ads</text>
+<rect x="241.3" y="428.0" width="205.3" height="62.0" rx="8" fill="#151b23" stroke="#9198a1"/>
+<text x="344.0" y="455.0" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">Data lake</text>
+<text x="344.0" y="474.0" font-size="13" font-weight="400" text-anchor="middle" fill="#9198a1">raw files</text>
+<rect x="458.7" y="428.0" width="205.3" height="62.0" rx="8" fill="#151b23" stroke="#9198a1"/>
+<text x="561.3333333333334" y="455.0" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">Data warehouse</text>
+<text x="561.3333333333334" y="474.0" font-size="13" font-weight="400" text-anchor="middle" fill="#9198a1">clean, read-only</text>
+<path d="M230.33333333333334 459L239.33333333333334 459" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M231.6 463.6L239.33333333333334 459L231.6 454.4" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M447.6666666666667 459L456.6666666666667 459" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M449.0 463.6L456.6666666666667 459L449.0 454.4" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M99.5 125L99.5 109" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M104.1 116.7L99.5 109L94.9 116.7" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M262.5 125L262.5 109" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M267.1 116.7L262.5 109L257.9 116.7" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M425.5 125L425.5 109" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M430.1 116.7L425.5 109L420.9 116.7" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M588.5 125L588.5 109" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M593.1 116.7L588.5 109L583.9 116.7" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M199.0 241L199.0 209" fill="none" stroke="#3fb950" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M203.6 216.7L199.0 209L194.4 216.7" fill="none" stroke="#3fb950" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M560 329L560 317" fill="none" stroke="#3fb950" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M564.6 324.7L560 317L555.4 324.7" fill="none" stroke="#3fb950" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M561.3333333333334 427L561.3333333333334 405" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M566.0 412.7L561.3333333333334 405L556.7 412.7" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle class="a10" cx="126.66666666666667" cy="459" r="5" fill="#4493f8" opacity="0"/>
+<circle class="a11" cx="560" cy="329" r="5" fill="#3fb950" opacity="0"/>
+<circle class="a12" cx="199.0" cy="241" r="5" fill="#db6d28" opacity="0"/>
+<circle class="a13" cx="99.5" cy="125" r="5" fill="#3fb950" opacity="0"/>
+<circle class="a14" cx="262.5" cy="125" r="5" fill="#3fb950" opacity="0"/>
+<circle class="a15" cx="425.5" cy="125" r="5" fill="#3fb950" opacity="0"/>
+<circle class="a16" cx="588.5" cy="125" r="5" fill="#3fb950" opacity="0"/>
+<rect x="684.0" y="52.0" width="172.0" height="438.0" rx="8" fill="#151b23" stroke="#3d444d"/>
+<text x="698" y="78" font-size="15" font-weight="600" text-anchor="start" fill="#f0f6fc">Quality</text>
+<circle cx="706.0" cy="115.0" r="8" fill="#12361f"/>
+<path class="a17" d="M702 115l3 4l6 -8" fill="none" stroke="#3fb950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="724" y="112" font-size="14" font-weight="600" text-anchor="start" fill="#f0f6fc">Data arrived</text>
+<text x="724" y="129" font-size="13" font-weight="400" text-anchor="start" fill="#9198a1">complete, on time</text>
+<circle cx="706.0" cy="170.0" r="8" fill="#12361f"/>
+<path class="a18" d="M702 170l3 4l6 -8" fill="none" stroke="#3fb950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="724" y="167" font-size="14" font-weight="600" text-anchor="start" fill="#f0f6fc">Sources agree</text>
+<text x="724" y="184" font-size="13" font-weight="400" text-anchor="start" fill="#9198a1">with each other</text>
+<circle cx="706.0" cy="225.0" r="8" fill="#12361f"/>
+<path class="a19" d="M702 225l3 4l6 -8" fill="none" stroke="#3fb950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="724" y="222" font-size="14" font-weight="600" text-anchor="start" fill="#f0f6fc">One metric</text>
+<text x="724" y="239" font-size="13" font-weight="400" text-anchor="start" fill="#9198a1">same everywhere</text>
+<circle cx="706.0" cy="280.0" r="8" fill="#12361f"/>
+<path class="a20" d="M702 280l3 4l6 -8" fill="none" stroke="#3fb950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="724" y="277" font-size="14" font-weight="600" text-anchor="start" fill="#f0f6fc">Dashboards</text>
+<text x="724" y="294" font-size="13" font-weight="400" text-anchor="start" fill="#9198a1">match the source</text>
+<circle cx="706.0" cy="335.0" r="8" fill="#12361f"/>
+<path class="a21" d="M702 335l3 4l6 -8" fill="none" stroke="#3fb950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="724" y="332" font-size="14" font-weight="600" text-anchor="start" fill="#f0f6fc">AI answers</text>
+<text x="724" y="349" font-size="13" font-weight="400" text-anchor="start" fill="#9198a1">known questions</text>
+<circle cx="706.0" cy="390.0" r="8" fill="#12361f"/>
+<path class="a22" d="M702 390l3 4l6 -8" fill="none" stroke="#3fb950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="724" y="387" font-size="14" font-weight="600" text-anchor="start" fill="#f0f6fc">Unusual values</text>
+<text x="724" y="404" font-size="13" font-weight="400" text-anchor="start" fill="#9198a1">reported daily</text>
+<circle cx="706.0" cy="445.0" r="8" fill="#12361f"/>
+<path class="a23" d="M702 445l3 4l6 -8" fill="none" stroke="#3fb950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="724" y="442" font-size="14" font-weight="600" text-anchor="start" fill="#f0f6fc">False alarms</text>
+<text x="724" y="459" font-size="13" font-weight="400" text-anchor="start" fill="#9198a1">checked too</text>
+</svg>

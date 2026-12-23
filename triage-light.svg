@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img" aria-label="Security operations AI. Alerts are brought to one format and routed to a playbook. Rules give findings for and against an attack. The history of the account, computer and address is added, a machine learning model estimates the risk, retrieval finds playbooks and similar past cases, and a panel of local language models votes with a chief model. Only rules can close a case; language models can keep it open or raise it. A person receives a case with evidence and with a list of what is missing."><style>@media (prefers-reduced-motion:no-preference){@keyframes a1{0%,5%{opacity:1}7%,26.0%{opacity:0.15}29.0%,100%{opacity:1}}.a1{animation:a1 14s infinite;}@keyframes a2{0%,5%{opacity:1}7%,29.0%{opacity:0.15}32.0%,100%{opacity:1}}.a2{animation:a2 14s infinite;}@keyframes a3{0%,5%{opacity:1}7%,32.0%{opacity:0.15}35.0%,100%{opacity:1}}.a3{animation:a3 14s infinite;}@keyframes a4{0%,5%{opacity:1}7%,35.0%{opacity:0.15}38.0%,100%{opacity:1}}.a4{animation:a4 14s infinite;}@keyframes a5{0%,5%{opacity:1}7%,14.0%{opacity:0.15}17.0%,100%{opacity:1}}.a5{animation:a5 14s infinite;}@keyframes a6{0%,5%{opacity:1}7%,17.0%{opacity:0.15}20.0%,100%{opacity:1}}.a6{animation:a6 14s infinite;}@keyframes a7{0%,5%{opacity:1}7%,20.0%{opacity:0.15}23.0%,100%{opacity:1}}.a7{animation:a7 14s infinite;}@keyframes a8{0%,5%{opacity:1}7%,23.0%{opacity:0.15}26.0%,100%{opacity:1}}.a8{animation:a8 14s infinite;}@keyframes a9{0%,5%{opacity:1}7%,66.0%{opacity:0.15}69.0%,100%{opacity:1}}.a9{animation:a9 14s infinite;}@keyframes a10{0%,6.0%{opacity:0;transform:translate(0,0)}6.4%{opacity:1;transform:translate(0.0px,0.0px)}10.4%{opacity:1;transform:translate(217.3px,0.0px)}14.4%{opacity:1;transform:translate(434.7px,0.0px)}18.4%{opacity:1;transform:translate(434.7px,-42.0px)}19.4%,100%{opacity:0;transform:translate(434.7px,-42.0px)}}.a10{animation:a10 14s infinite;}@keyframes a11{0%,26.0%{opacity:0;transform:translate(0,0)}26.4%{opacity:1;transform:translate(0.0px,0.0px)}38.4%{opacity:1;transform:translate(0.0px,-221.0px)}39.4%,100%{opacity:0;transform:translate(0.0px,-221.0px)}}.a11{animation:a11 14s infinite;}@keyframes a12{0%,38.0%{opacity:0;transform:translate(0,0)}38.4%{opacity:1;transform:translate(0.0px,0.0px)}43.9%{opacity:1;transform:translate(0.0px,-58.0px)}49.4%{opacity:1;transform:translate(116.0px,-58.0px)}54.9%{opacity:1;transform:translate(232.0px,-58.0px)}60.4%{opacity:1;transform:translate(322.0px,-58.0px)}61.4%,100%{opacity:0;transform:translate(322.0px,-58.0px)}}.a12{animation:a12 14s infinite;}@keyframes a13{0%,61.0%{opacity:0;transform:translate(0,0)}61.4%{opacity:1;transform:translate(0.0px,0.0px)}66.4%{opacity:1;transform:translate(-467.0px,-9.0px)}67.4%,100%{opacity:0;transform:translate(-467.0px,-9.0px)}}.a13{animation:a13 14s infinite;}@keyframes a14{0%,70.0%{opacity:0;transform:translate(0,0)}70.4%{opacity:1;transform:translate(0.0px,0.0px)}75.4%{opacity:1;transform:translate(0.0px,-24.0px)}76.4%,100%{opacity:0;transform:translate(0.0px,-24.0px)}}.a14{animation:a14 14s infinite;}@keyframes a15{0%,72.0%{opacity:0;transform:translate(0,0)}72.4%{opacity:1;transform:translate(0.0px,0.0px)}77.4%{opacity:1;transform:translate(0.0px,-24.0px)}78.4%,100%{opacity:0;transform:translate(0.0px,-24.0px)}}.a15{animation:a15 14s infinite;}@keyframes a16{0%,5%{opacity:1}7%,20.0%{opacity:0}23.0%,100%{opacity:1}}.a16{animation:a16 14s infinite;}@keyframes a17{0%,5%{opacity:1}7%,28.0%{opacity:0}31.0%,100%{opacity:1}}.a17{animation:a17 14s infinite;}@keyframes a18{0%,5%{opacity:1}7%,36.0%{opacity:0}39.0%,100%{opacity:1}}.a18{animation:a18 14s infinite;}@keyframes a19{0%,5%{opacity:1}7%,44.0%{opacity:0}47.0%,100%{opacity:1}}.a19{animation:a19 14s infinite;}@keyframes a20{0%,5%{opacity:1}7%,52.0%{opacity:0}55.0%,100%{opacity:1}}.a20{animation:a20 14s infinite;}@keyframes a21{0%,5%{opacity:1}7%,60.0%{opacity:0}63.0%,100%{opacity:1}}.a21{animation:a21 14s infinite;}}</style>
+<rect x=".5" y=".5" width="879" height="499" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="24" y="34" font-size="17" font-weight="600" text-anchor="start" fill="#1f2328">Security operations AI</text>
+<rect x="24.0" y="52.0" width="206.0" height="54.0" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="127.0" y="75.0" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Close</text>
+<text x="127.0" y="94.0" font-size="13" font-weight="400" text-anchor="middle" fill="#59636e">by rules only</text>
+<rect x="241.0" y="52.0" width="206.0" height="54.0" rx="8" fill="#f6f8fa" stroke="#bc4c00"/>
+<text x="344.0" y="75.0" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Raise</text>
+<text x="344.0" y="94.0" font-size="13" font-weight="400" text-anchor="middle" fill="#59636e">evidence attached</text>
+<rect x="458.0" y="52.0" width="206.0" height="54.0" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+<text x="561.0" y="75.0" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Ask a person</text>
+<text x="561.0" y="94.0" font-size="13" font-weight="400" text-anchor="middle" fill="#59636e">with what is missing</text>
+<rect x="241.0" y="132.0" width="423.0" height="96.0" rx="8" fill="#ffffff" stroke="#bc4c00"/>
+<text x="255" y="153" font-size="15" font-weight="600" text-anchor="start" fill="#1f2328">Local LLM panel</text>
+<rect x="255.0" y="166.0" width="72.0" height="46.0" rx="7" fill="#f6f8fa" stroke="#bc4c00"/>
+<text x="291.0" y="194" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2328">RAG</text>
+<path d="M329 189L342 189" fill="none" stroke="#818b98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M334.3 193.6L342 189L334.3 184.4" fill="none" stroke="#818b98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="345.0" y="166.0" width="124.0" height="46.0" rx="7" fill="#f6f8fa" stroke="#818b98"/>
+<text x="407.0" y="194" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2328">Analysts vote</text>
+<path d="M471 189L484 189" fill="none" stroke="#818b98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M476.3 193.6L484 189L476.3 184.4" fill="none" stroke="#818b98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="487.0" y="166.0" width="72.0" height="46.0" rx="7" fill="#f6f8fa" stroke="#818b98"/>
+<text x="523.0" y="194" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2328">Chief</text>
+<path d="M561 189L574 189" fill="none" stroke="#818b98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M566.3 193.6L574 189L566.3 184.4" fill="none" stroke="#818b98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="577.0" y="166.0" width="72.0" height="46.0" rx="7" fill="#f6f8fa" stroke="#bc4c00"/>
+<text x="613.0" y="194" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2328">Valve</text>
+<rect x="24.0" y="248.0" width="640.0" height="72.0" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="38" y="270" font-size="15" font-weight="600" text-anchor="start" fill="#1f2328">Knowledge</text>
+<rect class="a1" x="38.0" y="282.0" width="122.0" height="26.0" rx="13" fill="#ffffff" stroke="#1a7f37"/>
+<text class="a1" x="99.0" y="300" font-size="13" font-weight="400" text-anchor="middle" fill="#1f2328">250+ playbooks</text>
+<rect class="a2" x="169.0" y="282.0" width="94.0" height="26.0" rx="13" fill="#ffffff" stroke="#1a7f37"/>
+<text class="a2" x="216.0" y="300" font-size="13" font-weight="400" text-anchor="middle" fill="#1f2328">past cases</text>
+<rect class="a3" x="272.0" y="282.0" width="143.0" height="26.0" rx="13" fill="#ffffff" stroke="#1a7f37"/>
+<text class="a3" x="343.5" y="300" font-size="13" font-weight="400" text-anchor="middle" fill="#1f2328">false alarm rules</text>
+<rect class="a4" x="424.0" y="282.0" width="143.0" height="26.0" rx="13" fill="#ffffff" stroke="#1a7f37"/>
+<text class="a4" x="495.5" y="300" font-size="13" font-weight="400" text-anchor="middle" fill="#1f2328">attack techniques</text>
+<rect x="24.0" y="336.0" width="640.0" height="72.0" rx="8" fill="#f6f8fa" stroke="#818b98"/>
+<text x="38" y="358" font-size="15" font-weight="600" text-anchor="start" fill="#1f2328">Rules, context and models</text>
+<rect class="a5" x="38.0" y="370.0" width="129.0" height="26.0" rx="13" fill="#ffffff" stroke="#818b98"/>
+<text class="a5" x="102.5" y="388" font-size="13" font-weight="400" text-anchor="middle" fill="#1f2328">for and against</text>
+<rect class="a6" x="176.0" y="370.0" width="136.0" height="26.0" rx="13" fill="#ffffff" stroke="#818b98"/>
+<text class="a6" x="244.0" y="388" font-size="13" font-weight="400" text-anchor="middle" fill="#1f2328">account timeline</text>
+<rect class="a7" x="321.0" y="370.0" width="73.0" height="26.0" rx="13" fill="#ffffff" stroke="#818b98"/>
+<text class="a7" x="357.5" y="388" font-size="13" font-weight="400" text-anchor="middle" fill="#1f2328">ML risk</text>
+<rect class="a8" x="403.0" y="370.0" width="94.0" height="26.0" rx="13" fill="#ffffff" stroke="#818b98"/>
+<text class="a8" x="450.0" y="388" font-size="13" font-weight="400" text-anchor="middle" fill="#1f2328">base rates</text>
+<rect x="24.0" y="428.0" width="205.3" height="50.0" rx="8" fill="#f6f8fa" stroke="#818b98"/>
+<text x="126.66666666666667" y="449.0" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Alerts</text>
+<text x="126.66666666666667" y="468.0" font-size="13" font-weight="400" text-anchor="middle" fill="#59636e">every customer apart</text>
+<rect x="241.3" y="428.0" width="205.3" height="50.0" rx="8" fill="#f6f8fa" stroke="#818b98"/>
+<text x="344.0" y="449.0" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">One format</text>
+<text x="344.0" y="468.0" font-size="13" font-weight="400" text-anchor="middle" fill="#59636e">adapter per source</text>
+<path d="M230.33333333333334 453L239.33333333333334 453" fill="none" stroke="#818b98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M231.6 457.6L239.33333333333334 453L231.6 448.4" fill="none" stroke="#818b98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="458.7" y="428.0" width="205.3" height="50.0" rx="8" fill="#f6f8fa" stroke="#818b98"/>
+<text x="561.3333333333334" y="449.0" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">Route</text>
+<text x="561.3333333333334" y="468.0" font-size="13" font-weight="400" text-anchor="middle" fill="#59636e">to a playbook</text>
+<path d="M447.6666666666667 453L456.6666666666667 453" fill="none" stroke="#818b98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M449.0 457.6L456.6666666666667 453L449.0 448.4" fill="none" stroke="#818b98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M561.3333333333334 427L561.3333333333334 411" fill="none" stroke="#818b98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M566.0 418.7L561.3333333333334 411L556.7 418.7" fill="none" stroke="#818b98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M560 335L560 323" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M564.6 330.7L560 323L555.4 330.7" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M291.0 247L291.0 215" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M295.6 222.7L291.0 215L286.4 222.7" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M127 247L127 109" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M131.6 116.7L127 109L122.4 116.7" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M344 131L344 109" fill="none" stroke="#bc4c00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M348.6 116.7L344 109L339.4 116.7" fill="none" stroke="#bc4c00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M561 131L561 109" fill="none" stroke="#0969da" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M565.6 116.7L561 109L556.4 116.7" fill="none" stroke="#0969da" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M239 180H146" fill="none" stroke="#818b98" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<path class="a9" d="M176 168l24 24m0 -24l-24 24" fill="none" stroke="#bc4c00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle class="a10" cx="126.66666666666667" cy="453" r="5" fill="#0969da" opacity="0"/>
+<circle class="a11" cx="127" cy="330" r="5" fill="#1a7f37" opacity="0"/>
+<circle class="a12" cx="291.0" cy="247" r="5" fill="#bc4c00" opacity="0"/>
+<circle class="a13" cx="613.0" cy="189" r="5" fill="#bc4c00" opacity="0"/>
+<circle class="a14" cx="344" cy="131" r="5" fill="#bc4c00" opacity="0"/>
+<circle class="a15" cx="561" cy="131" r="5" fill="#0969da" opacity="0"/>
+<rect x="684.0" y="52.0" width="172.0" height="426.0" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="698" y="78" font-size="15" font-weight="600" text-anchor="start" fill="#1f2328">Control</text>
+<circle cx="706.0" cy="117.0" r="8" fill="#dafbe1"/>
+<path class="a16" d="M702 117l3 4l6 -8" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="724" y="114" font-size="14" font-weight="600" text-anchor="start" fill="#1f2328">Real evidence</text>
+<text x="724" y="131" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">or no verdict</text>
+<circle cx="706.0" cy="179.0" r="8" fill="#dafbe1"/>
+<path class="a17" d="M702 179l3 4l6 -8" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="724" y="176" font-size="14" font-weight="600" text-anchor="start" fill="#1f2328">Missing data</text>
+<text x="724" y="193" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">is named</text>
+<circle cx="706.0" cy="241.0" r="8" fill="#dafbe1"/>
+<path class="a18" d="M702 241l3 4l6 -8" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="724" y="238" font-size="14" font-weight="600" text-anchor="start" fill="#1f2328">Unseen cases</text>
+<text x="724" y="255" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">for every test</text>
+<circle cx="706.0" cy="303.0" r="8" fill="#dafbe1"/>
+<path class="a19" d="M702 303l3 4l6 -8" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="724" y="300" font-size="14" font-weight="600" text-anchor="start" fill="#1f2328">Missed attacks</text>
+<text x="724" y="317" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">counted apart</text>
+<circle cx="706.0" cy="365.0" r="8" fill="#dafbe1"/>
+<path class="a20" d="M702 365l3 4l6 -8" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="724" y="362" font-size="14" font-weight="600" text-anchor="start" fill="#1f2328">Hidden orders</text>
+<text x="724" y="379" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">cannot close a case</text>
+<circle cx="706.0" cy="427.0" r="8" fill="#dafbe1"/>
+<path class="a21" d="M702 427l3 4l6 -8" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="724" y="424" font-size="14" font-weight="600" text-anchor="start" fill="#1f2328">Local models</text>
+<text x="724" y="441" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">no cloud needed</text>
+</svg>

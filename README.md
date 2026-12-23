@@ -2,43 +2,149 @@
 
 **I design and build data and AI systems, from the mathematics to the working product.** 25 years in data, end to end. I am also a mother of four.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./idea-dark.svg">
-  <img src="./idea-light.svg" width="880" alt="The common idea of the projects: predict what is already known and keep only the difference. Prediction plus difference gives the original data, bit for bit. mlcodec predicts from the base model or the previous checkpoint, mlcodec-replay from the optimizer arithmetic, ffmpeg-dcx from the previous frame, earlier samples and nearby values; dsc-core computes a shared prompt once.">
-</picture>
-
-## What I work on
+## What I build
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./models-dark.svg">
-  <img src="./models-light.svg" width="880" alt="Four small animations of kinds of models: a line fitted to noisy data, the shortest route through points, points sorted into groups, and a neural network whose error falls during training.">
+  <source media="(prefers-color-scheme: dark)" srcset="./products-dark.svg">
+  <img src="./products-light.svg" width="880" alt="Five products on shared layers. Products: a data and AI platform, security operations AI, game recording intelligence, game worlds for AI, codecs and training tools. Layers: delivery through BI dashboards, chat and Claude, case reports, APIs and packages; control by guards, test sets, quality checks and people; intelligence from LLM agents, RAG, machine learning, neural networks, signal processing and statistics; meaning in a semantic layer, a knowledge base and labels; data in pipelines, a data lake and a warehouse; and the sources. The animation lights the layers that each product uses.">
 </picture>
 
-- **Video and games:** quality and fraud checks for recorded gameplay, time alignment of recordings from several players, and
-  a web game engine whose sessions become datasets with exact depth and labels.
-- **Neural networks:** research on a video world model that follows the player's actions; a 124M-parameter language model
-  trained from scratch on a laptop GPU.
-- **Data platforms:** warehouses, metric definitions, and an AI analyst whose answers are checked by code before anyone sees them.
-- **AI agents:** triage of security alerts, where language models may raise an alarm but never close one; teams of coding agents.
-- **Mathematics and signals:** exact laws hidden in numeric data, the sign problem of quantum chemistry, faults in spacecraft
-  telemetry, statistical earthquake prediction.
-- **Business models:** fraud, segmentation, recommendations, churn and lifetime value.
-- **Compression and training:** the open projects below.
+Five products, each built through all the layers, from raw data to the people who use it.
 
-## Projects
+## BI and data engineering
 
-| Project | Purpose | Key result |
-|---|---|---|
-| [**mlcodec**](https://github.com/sofffik/mlcodec) | Lossless compression of model weights, checkpoints, fine-tunes and GGUF repositories | 109 GB of public GGUF repositories reduced to **14.6 %**, given the original float weights; Hugging Face Xet: 81.3 %. BLOOM-176B checkpoints saved 1,000 steps apart: **32 %** |
-| [**mlcodec-replay**](https://github.com/sofffik/mlcodec-replay) | Bit-exact rollback to any step of a PyTorch training run | **0.92 bytes** per parameter for each BF16 step, against 12 for a full checkpoint |
-| [**dsc-core**](https://github.com/sofffik/dsc-core) | GRPO and full fine-tuning of language models on small GPUs | **1.9 times less** GPU memory for a GRPO step than the usual trainer with the same SGD update: 1.76 against 3.38 GiB |
-| [**ffmpeg-dcx**](https://github.com/sofffik/ffmpeg-dcx) | Lossless video, audio and float depth codecs for FFmpeg | Video **4-6 % smaller** than x264 in its slowest lossless preset, on 14 clips in 1080p |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./data-dark.svg">
+  <img src="./data-light.svg" width="880" alt="From raw data to a decision: product events, payments, advertising, devices and medical data go through checked pipelines into a warehouse and a data lake. Metrics and models are built on top, and people decide with dashboards, forecasts and experiments.">
+</picture>
 
-`pip install mlcodec`
+- **Warehouses and data lakes from zero.** Data models, ETL and ELT, governance and access: Snowflake, BigQuery, Redshift, SQL
+  Server, Oracle, Spark, AWS and Azure.
+- **Reporting that people use.** KPI systems and dashboards for management, marketing, product, finance and investors: Tableau,
+  Power BI, Looker and my own applications.
+- **Product and marketing analytics.** User journeys, retention, cohorts, attribution, cost of a user, return on spend and
+  game economies.
+- **Experiments and statistics.** Design of experiments, monitoring of A/B tests, Bayesian, survival, multivariate and
+  nonparametric methods, time series and stochastic processes.
+- **Leadership.** Roadmaps, hiring, teams of 4-8 people across countries, and results explained to executives and investors.
 
-The repositories whose names end in `-runner` only run automated benchmarks.
+## How I think
 
-## Video and audio codecs
+I look for the right question before the answer, and often borrow a structure from another field.
+
+- **Judge a video without watching it.** The encoder has already done the analysis: it spends few bytes on a frozen or repeated
+  picture. So the size of each compressed frame is a measurement.
+- **Treat two players as two sound recordings.** Their network traffic can be compared like two signals, with a separate threshold
+  for every game.
+- **Refuse an impossible result.** A model said that the player's input hardly affects the picture. In a video game that cannot be
+  true, so I checked the data: the actions were out of step with the video.
+- **See a checkpoint as a video frame.** Each version of a neural network differs a little from the one before, so it can be stored
+  like the next frame of a film.
+- **Use structure where instructions fail.** A language model kept changing its answer with the wording of the question. Now code
+  chooses the metric and the period, and the model explains.
+- **Price the two errors differently.** A false alarm costs minutes, a missed attack can cost the company. So AI may raise an
+  alert and never close it.
+- **Measure the limit first.** The noise floor of a video shows how far any lossless codec can go, before one is built.
+
+## The products in detail
+
+### Recorded gameplay: quality, anti-cheat, players and actions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./recordings-dark.svg">
+  <img src="./recordings-light.svg" width="880" alt="Illustration: signals of one recorded game session on one time axis. The checks mark frozen video, scripted mouse movement and typing in chat, give the pressed keys names of game actions, and recognise a person by the way of playing. Below, the events of two players from the same match are shifted until they lie on one clock.">
+</picture>
+
+An engine and a service that judge a recorded game session from video, mouse, keyboard, gamepad, game events and network
+traffic together, and compare every game with its own clean recordings.
+
+- **Video as a signal.** Frozen, looped and copied video is found with signal processing on the sizes of the compressed frames,
+  without decoding the pictures.
+- **Input as a signal.** Scripts, macros and mouse jigglers give themselves away by rhythm, smoothness and repetition. Mouse and
+  gamepad have separate checks. Idle time, a broken logger and an empty delivery are three different verdicts.
+- **A fingerprint for every person.** People differ in how they move the mouse and hold the keys. I study this as a way to
+  recognise the same person in a new recording and to find shared accounts.
+- **A barcode for every session.** All channels of a session become one picture, so a repeated or empty session shows at once.
+- **Who played together.** Players of one match are found among separate recordings, from game events first and network traffic
+  second. The network traffic of two players is compared like two recordings of one sound.
+- **Synchronisation.** Players are placed on one clock from clock readings, game events, network, input, sound, loading screens
+  and on-screen timers, and the result is checked against a signal that was not used for it.
+- **Chat from keystrokes.** Typed messages are told apart from gameplay by how long the keys are held.
+- **Meaning of input, game by game.** Keys and mouse become named actions through a vocabulary and rules for each game. When the
+  input alone cannot decide between two actions, the result says so.
+
+### Data and AI platform
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./platform-dark.svg">
+  <img src="./platform-light.svg" width="880" alt="Data and AI platform. Sources: product events, payments, marketing channels. They are loaded into a data lake and a data warehouse. A semantic layer defines metrics, joins and business rules. Analytics cover cohorts, lifetime value, attribution and anomalies. Language model agents find the right definitions with retrieval, write the query, a guard checks it, and the answer is checked. Results reach people through BI dashboards, reports and alerts, a chat, and Claude for the whole company. Quality checks run on every layer.">
+</picture>
+
+A complete product for a company's data: sources, data lake, warehouse, semantic layer, analytics, BI, and language model agents on
+top. People use it in dashboards, in reports and alerts, in a chat, and inside Claude.
+
+- **Semantic layer.** Metrics, tables, joins, business rules and known faults of the data are written down for the machine. The
+  same question in different words leads to one definition and one number.
+- **RAG over the company's own knowledge.** Before an agent writes a query, it looks up metric definitions, table diagrams, join
+  rules and SQL examples that were checked before.
+- **Analytics.** Cohorts, lifetime value, payback, attribution, the real effect of a marketing channel, and unusual values.
+- **Routing.** A small model recognises the kind of question. Known metrics are answered from their definition without a language
+  model writing SQL; open questions go to an agent that investigates step by step; strategic questions are split into several
+  lines of analysis.
+- **Checks before the answer.** A guard stops queries that would give a believable but wrong number, such as a join that counts
+  revenue many times. Advice to spend money is held back when it rests on numbers that cannot be right.
+- **Quality layers.** Agents check the data, the definitions, the dashboards and the analyst every day or every week: complete
+  data, agreement between sources, the same metric on every page, test questions with known answers. Another check looks for
+  false alarms.
+- **Marketing economics.** Spend is followed from the campaign to the account, then to lifetime value, return and payback by
+  cohort.
+- **Inside Claude.** A server and a plugin give Claude the same definitions, checks and dashboards that the application uses.
+- **Cost.** Four levels of cache, a daily budget for each user and a choice of model by task.
+
+### Security operations AI
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./triage-dark.svg">
+  <img src="./triage-light.svg" width="880" alt="Security operations AI. Alerts are brought to one format and routed to a playbook. Rules give findings for and against an attack. The history of the account, computer and address is added, a machine learning model estimates the risk, retrieval finds playbooks and similar past cases, and a panel of local language models votes with a chief model. Only rules can close a case; language models can keep it open or raise it. A person receives a case with evidence and with a list of what is missing.">
+</picture>
+
+A product for security teams, now a working prototype: it takes in alerts, investigates them with rules, machine learning, RAG and
+a panel of language models, and hands a person a finished case that says what could not be checked.
+
+- **Knowledge.** More than 250 public playbooks brought into one format and merged by topic, with their decision rules and
+  descriptions of false alarms. Rules produce findings for and against an attack, each with a weight.
+- **History.** Cases are joined by account, computer and address into a timeline. Several quiet alerts about one account can
+  matter more than one loud alert.
+- **Machine learning.** A gradient boosting model estimates whether an alert is real and passes on the reasons. It is
+  tested only on cases it has not seen.
+- **A panel of language models.** Several security models read the findings and similar past cases, ask for missing data and vote;
+  a reasoning model writes the conclusion.
+- **A one-way valve.** Code accepts only answers that cite a real check, and never lets the panel close an alert. Text hidden in
+  an alert therefore cannot talk the panel into closing it.
+- **Errors by type.** Missed attacks are counted separately from false alarms, because an average hides them.
+
+### Games that produce datasets
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./engine-dark.svg">
+  <img src="./engine-light.svg" width="880" alt="Illustration: one frame of a game session, replayed exactly and drawn four times: the picture, the depth, the objects with their labels, and the motion between frames.">
+</picture>
+
+A browser game engine for co-op games with one to four players: flying, boats and night racing. Because the engine is my own, every
+label is known exactly and nothing has to be estimated from the video.
+
+- **Exact replay.** The simulation runs in fixed steps with its own mathematics and random numbers. A session is stored as input,
+  and a replay must reach the same state at every step.
+- **Every layer of the picture.** Colour, depth, surface directions, objects, materials, motion of every pixel and camera, together with
+  input, events and network. Each layer, its precision and frame rate can be switched on or off.
+- **Checks from geometry.** Motion is followed there and back and compared with depth and camera. Planted errors prove that
+  every check works. A frame with one unlabelled pixel is refused.
+- **Play over the network.** Rooms, reconnection, and computer players that a person can replace during the game.
+- **Test players with characters.** A beginner, a player who drives into walls, one who does nothing. They find faults that
+  ordinary test bots miss.
+- **Built by a team of AI agents** under rules I set: the one who builds never approves, and progress is counted from evidence.
+
+## Codecs
 
 ### Video: dcxv
 
@@ -69,13 +175,80 @@ description of the predictor.
 - **Size:** smaller than FLAC and WavPack on all 16 test songs. Monkey's Audio is 0.8 % smaller.
 - **Speed:** the learning costs time, and FLAC decodes 4.5 times faster.
 
+### Depth and single frames: dcx
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dcx-dark.svg">
+  <img src="./dcx-light.svg" width="880" alt="The dcx codec works on every frame alone. A value is predicted from its neighbours that are already decoded. For each frame the encoder tries three predictors, the middle of the neighbours, a plane through them, and the left value, and takes the best one. Only the error is stored, and the frame comes back bit for bit.">
+</picture>
+
+The second codec for pictures. dcx was built for 32-bit float depth maps and also takes 8-bit colour video. Every frame is coded
+alone, so any frame opens without the others. The encoder tries three ways to predict a value from its neighbours and keeps the
+best one for each frame. For ordinary video, dcxv gives smaller files, because it also uses the previous frames.
+
+Model weights, checkpoints and GGUF files are the subject of **mlcodec** below.
+
+## Models and research
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./models-dark.svg">
+  <img src="./models-light.svg" width="880" alt="Four small animations of kinds of models: a line fitted to noisy data, the shortest route through points, points sorted into groups, and a neural network whose error falls during training. An illustration, not measured data.">
+</picture>
+
+- **Recommendation systems** for content feeds, music catalogues and games, with A/B tests against lists made by editors.
+- **Anomaly and fraud detection** in online banking, product metrics, recorded gameplay and
+  spacecraft telemetry: 0.909 on the light channel set of Mission 2 of the ESA benchmark, second of 12 methods (best 0.949).
+- **Health data.** I led machine learning in digital health: recommendations, anomaly detection, language processing, clustering, churn
+  and models for clinical research.
+- **Business models.** Lifetime value, churn, survival, segmentation, forecasting and A/B testing.
+- **Mathematics and signals.** Exact laws hidden in numeric data, the sign problem of quantum chemistry, pitch detection in music,
+  statistical earthquake prediction.
+
+### World model for a game
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./world-dark.svg">
+  <img src="./world-light.svg" width="880" alt="World model: from the past frames and the input of the player one network marks where the picture will change, a diffusion model draws what appears there, and both give the next frame. An illustration, not measured data.">
+</picture>
+
+A model that learns a game from recordings and draws its next frames. It reads not only the picture and the keys but also
+named actions, sound and the second player.
+
+- One network decides where the picture will change, and a diffusion model draws what appears there.
+- Best results so far: sharp single frames, and moving parts predicted better than by repeating the last frame. With a real frame
+  put back every few steps, the generated video scored better than a still picture.
+- I replaced the average error, which rewards blurred pictures, with a score of motion, edges and structure, checked by eye.
+- Open: long sequences without real frames, and a stronger response to the player.
+
+**Related models:** mouse and keys recovered from video alone, tested on players the network had never seen; labels for game
+surfaces transferred from photographs; a language model with 124M parameters trained from scratch on a laptop GPU.
+
+## Open projects
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./idea-dark.svg">
+  <img src="./idea-light.svg" width="880" alt="The common idea of the projects: predict what is already known and keep only the difference. Prediction plus difference gives the original data, bit for bit. mlcodec predicts from the base model or the previous checkpoint, mlcodec-replay from the optimizer arithmetic, ffmpeg-dcx from the previous frame, earlier samples and nearby values; dsc-core computes a shared prompt once.">
+</picture>
+
+| Project | Purpose | Key result |
+|---|---|---|
+| [**mlcodec**](https://github.com/sofffik/mlcodec) | Lossless compression of model weights, checkpoints, fine-tunes and GGUF repositories | 109 GB of public GGUF repositories reduced to **14.6 %**, given the original float weights; Hugging Face Xet: 81.3 %. BLOOM-176B checkpoints saved 1,000 steps apart: **32 %** |
+| [**mlcodec-replay**](https://github.com/sofffik/mlcodec-replay) | Bit-exact rollback to any step of a PyTorch training run | **0.92 bytes** per parameter for each BF16 step, against 12 for a full checkpoint |
+| [**dsc-core**](https://github.com/sofffik/dsc-core) | GRPO and full fine-tuning of language models on small GPUs | **1.9 times less** GPU memory for a GRPO step than the usual trainer with the same SGD update: 1.76 against 3.38 GiB |
+| [**ffmpeg-dcx**](https://github.com/sofffik/ffmpeg-dcx) | Lossless video, audio and float depth codecs for FFmpeg | Video **4-6 % smaller** than x264 in its slowest lossless preset, on 14 clips in 1080p |
+
+`pip install mlcodec`
+
+The repositories whose names end in `-runner` only run automated benchmarks.
+
 ## How they work
 
 ### mlcodec
 
 **1. GGUF repositories.** A repository often holds many quantised versions of one model. mlcodec starts from the original float
 weights, repeats the quantisation of llama.cpp and stores only what differs. Every file is rebuilt bit for bit; the original
-weights are needed for that.
+weights are needed for that. The 14.6 % is the sum over 11 repositories, measured in three runs; single repositories
+range from under 1 % to 79 %.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./mlcodec-dark.svg">
@@ -133,9 +306,9 @@ breaks. Replay goes back to step 100, where the weights and the optimizer are th
 
 ## Education
 
-- **MSc, Computer Science:** Data Science and Machine Learning
-- **MSc, Applied Statistics**
-- **BSc, Statistics and Operations Research**
+- **MSc, Computer Science:** Data Science and Machine Learning, Reichman University
+- **MSc, Applied Statistics**, Tel Aviv University, distinction student
+- **BSc, Statistics and Operations Research**, Tel Aviv University
 
 ## Licensing
 

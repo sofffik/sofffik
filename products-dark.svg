@@ -1,0 +1,375 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img" aria-label="Five products on shared layers. Products: a data and AI platform, security operations AI, game recording intelligence, game worlds for AI, codecs and training tools. Layers: delivery through BI dashboards, chat and Claude, case reports, APIs and packages; control by guards, test sets, quality checks and people; intelligence from LLM agents, RAG, machine learning, neural networks, signal processing and statistics; meaning in a semantic layer, a knowledge base and labels; data in pipelines, a data lake and a warehouse; and the sources. The animation lights the layers that each product uses."><style>@media (prefers-reduced-motion:no-preference){@keyframes a1{0%{opacity:0}12.90%{opacity:0}14.10%,22.60%{opacity:1}23.80%{opacity:0}100%{opacity:0}}.a1{animation:a1 20s infinite;}@keyframes a2{0%{opacity:0}31.30%{opacity:0}32.50%,41.00%{opacity:1}42.20%{opacity:0}100%{opacity:0}}.a2{animation:a2 20s infinite;}@keyframes a3{0%{opacity:0}49.70%{opacity:0}50.90%,59.40%{opacity:1}60.60%{opacity:0}100%{opacity:0}}.a3{animation:a3 20s infinite;}@keyframes a4{0%{opacity:0}68.10%{opacity:0}69.30%,77.80%{opacity:1}79.00%{opacity:0}100%{opacity:0}}.a4{animation:a4 20s infinite;}@keyframes a5{0%{opacity:0}86.50%{opacity:0}87.70%,96.20%{opacity:1}97.40%{opacity:0}100%{opacity:0}}.a5{animation:a5 20s infinite;}@keyframes a6{0%{opacity:0}11.75%{opacity:0}12.95%,22.60%{opacity:1}23.80%{opacity:0}100%{opacity:0}}.a6{animation:a6 20s infinite;}@keyframes a7{0%{opacity:0}11.75%{opacity:0}12.95%,22.60%{opacity:1}23.80%{opacity:0}100%{opacity:0}}.a7{animation:a7 20s infinite;}@keyframes a8{0%{opacity:0}30.15%{opacity:0}31.35%,41.00%{opacity:1}42.20%{opacity:0}48.55%{opacity:0}49.75%,59.40%{opacity:1}60.60%{opacity:0}100%{opacity:0}}.a8{animation:a8 20s infinite;}@keyframes a9{0%{opacity:0}11.75%{opacity:0}12.95%,22.60%{opacity:1}23.80%{opacity:0}48.55%{opacity:0}49.75%,59.40%{opacity:1}60.60%{opacity:0}66.95%{opacity:0}68.15%,77.80%{opacity:1}79.00%{opacity:0}85.35%{opacity:0}86.55%,96.20%{opacity:1}97.40%{opacity:0}100%{opacity:0}}.a9{animation:a9 20s infinite;}@keyframes a10{0%{opacity:0}85.35%{opacity:0}86.55%,96.20%{opacity:1}97.40%{opacity:0}100%{opacity:0}}.a10{animation:a10 20s infinite;}@keyframes a11{0%{opacity:0}10.60%{opacity:0}11.80%,22.60%{opacity:1}23.80%{opacity:0}29.00%{opacity:0}30.20%,41.00%{opacity:1}42.20%{opacity:0}84.20%{opacity:0}85.40%,96.20%{opacity:1}97.40%{opacity:0}100%{opacity:0}}.a11{animation:a11 20s infinite;}@keyframes a12{0%{opacity:0}10.60%{opacity:0}11.80%,22.60%{opacity:1}23.80%{opacity:0}29.00%{opacity:0}30.20%,41.00%{opacity:1}42.20%{opacity:0}47.40%{opacity:0}48.60%,59.40%{opacity:1}60.60%{opacity:0}65.80%{opacity:0}67.00%,77.80%{opacity:1}79.00%{opacity:0}84.20%{opacity:0}85.40%,96.20%{opacity:1}97.40%{opacity:0}100%{opacity:0}}.a12{animation:a12 20s infinite;}@keyframes a13{0%{opacity:0}10.60%{opacity:0}11.80%,22.60%{opacity:1}23.80%{opacity:0}47.40%{opacity:0}48.60%,59.40%{opacity:1}60.60%{opacity:0}65.80%{opacity:0}67.00%,77.80%{opacity:1}79.00%{opacity:0}100%{opacity:0}}.a13{animation:a13 20s infinite;}@keyframes a14{0%{opacity:0}10.60%{opacity:0}11.80%,22.60%{opacity:1}23.80%{opacity:0}29.00%{opacity:0}30.20%,41.00%{opacity:1}42.20%{opacity:0}100%{opacity:0}}.a14{animation:a14 20s infinite;}@keyframes a15{0%{opacity:0}9.45%{opacity:0}10.65%,22.60%{opacity:1}23.80%{opacity:0}27.85%{opacity:0}29.05%,41.00%{opacity:1}42.20%{opacity:0}100%{opacity:0}}.a15{animation:a15 20s infinite;}@keyframes a16{0%,100%{opacity:1}25%{opacity:.25}}.a16{animation:a16 3s infinite;}@keyframes a17{0%,100%{opacity:1}50%{opacity:.25}}.a17{animation:a17 3s infinite;}@keyframes a18{0%,100%{opacity:1}75%{opacity:.25}}.a18{animation:a18 3s infinite;}@keyframes a19{0%{opacity:0}9.45%{opacity:0}10.65%,22.60%{opacity:1}23.80%{opacity:0}27.85%{opacity:0}29.05%,41.00%{opacity:1}42.20%{opacity:0}100%{opacity:0}}.a19{animation:a19 20s infinite;}@keyframes a20{0%,100%{transform:translateY(-5px)}50%{transform:translateY(6px)}}.a20{animation:a20 4s infinite;}@keyframes a21{0%{opacity:0}27.85%{opacity:0}29.05%,41.00%{opacity:1}42.20%{opacity:0}46.25%{opacity:0}47.45%,59.40%{opacity:1}60.60%{opacity:0}100%{opacity:0}}.a21{animation:a21 20s infinite;}@keyframes a22{0%,100%{opacity:1}25%{opacity:.3}}.a22{animation:a22 4s infinite;}@keyframes a23{0%,100%{opacity:1}50%{opacity:.3}}.a23{animation:a23 4s infinite;}@keyframes a24{0%,100%{opacity:1}75%{opacity:.3}}.a24{animation:a24 4s infinite;}@keyframes a25{0%{opacity:0}64.65%{opacity:0}65.85%,77.80%{opacity:1}79.00%{opacity:0}100%{opacity:0}}.a25{animation:a25 20s infinite;}@keyframes a26{0%,100%{opacity:1}20%{opacity:.25}}.a26{animation:a26 2s infinite;}@keyframes a27{0%,100%{opacity:1}45%{opacity:.25}}.a27{animation:a27 2s infinite;}@keyframes a28{0%,100%{opacity:1}70%{opacity:.25}}.a28{animation:a28 2s infinite;}@keyframes a29{0%{opacity:0}46.25%{opacity:0}47.45%,59.40%{opacity:1}60.60%{opacity:0}83.05%{opacity:0}84.25%,96.20%{opacity:1}97.40%{opacity:0}100%{opacity:0}}.a29{animation:a29 20s infinite;}@keyframes a30{0%,5%{stroke-dashoffset:0}7%,8.0%{stroke-dashoffset:1}70.0%,100%{stroke-dashoffset:0}}.a30{animation:a30 5s infinite;stroke-dasharray:1}@keyframes a31{0%{opacity:0}9.45%{opacity:0}10.65%,22.60%{opacity:1}23.80%{opacity:0}27.85%{opacity:0}29.05%,41.00%{opacity:1}42.20%{opacity:0}46.25%{opacity:0}47.45%,59.40%{opacity:1}60.60%{opacity:0}83.05%{opacity:0}84.25%,96.20%{opacity:1}97.40%{opacity:0}100%{opacity:0}}.a31{animation:a31 20s infinite;}@keyframes a32{0%,100%{transform:rotate(0)}30%{transform:rotate(12deg)}60%{transform:rotate(-7deg)}}.a32{animation:a32 5s infinite;transform-box:fill-box;transform-origin:center}@keyframes a33{0%{opacity:0}8.30%{opacity:0}9.50%,22.60%{opacity:1}23.80%{opacity:0}100%{opacity:0}}.a33{animation:a33 20s infinite;}@keyframes a34{0%{opacity:0}8.30%{opacity:0}9.50%,22.60%{opacity:1}23.80%{opacity:0}26.70%{opacity:0}27.90%,41.00%{opacity:1}42.20%{opacity:0}100%{opacity:0}}.a34{animation:a34 20s infinite;}@keyframes a35{0%{opacity:0}26.70%{opacity:0}27.90%,41.00%{opacity:1}42.20%{opacity:0}45.10%{opacity:0}46.30%,59.40%{opacity:1}60.60%{opacity:0}63.50%{opacity:0}64.70%,77.80%{opacity:1}79.00%{opacity:0}100%{opacity:0}}.a35{animation:a35 20s infinite;}@keyframes a36{0%{opacity:0}81.90%{opacity:0}83.10%,96.20%{opacity:1}97.40%{opacity:0}100%{opacity:0}}.a36{animation:a36 20s infinite;}@keyframes a37{0%{opacity:0}7.15%{opacity:0}8.35%,22.60%{opacity:1}23.80%{opacity:0}25.55%{opacity:0}26.75%,41.00%{opacity:1}42.20%{opacity:0}43.95%{opacity:0}45.15%,59.40%{opacity:1}60.60%{opacity:0}100%{opacity:0}}.a37{animation:a37 20s infinite;}@keyframes a38{0%{opacity:0}7.15%{opacity:0}8.35%,22.60%{opacity:1}23.80%{opacity:0}43.95%{opacity:0}45.15%,59.40%{opacity:1}60.60%{opacity:0}100%{opacity:0}}.a38{animation:a38 20s infinite;}@keyframes a39{0%{opacity:0}7.15%{opacity:0}8.35%,22.60%{opacity:1}23.80%{opacity:0}100%{opacity:0}}.a39{animation:a39 20s infinite;}@keyframes a40{0%{opacity:0}62.35%{opacity:0}63.55%,77.80%{opacity:1}79.00%{opacity:0}80.75%{opacity:0}81.95%,96.20%{opacity:1}97.40%{opacity:0}100%{opacity:0}}.a40{animation:a40 20s infinite;}@keyframes a41{0%{opacity:0}6.00%{opacity:0}7.20%,22.60%{opacity:1}23.80%{opacity:0}42.80%{opacity:0}44.00%,59.40%{opacity:1}60.60%{opacity:0}100%{opacity:0}}.a41{animation:a41 20s infinite;}@keyframes a42{0%{opacity:0}6.00%{opacity:0}7.20%,22.60%{opacity:1}23.80%{opacity:0}100%{opacity:0}}.a42{animation:a42 20s infinite;}@keyframes a43{0%{opacity:0}6.00%{opacity:0}7.20%,22.60%{opacity:1}23.80%{opacity:0}100%{opacity:0}}.a43{animation:a43 20s infinite;}@keyframes a44{0%{opacity:0}24.40%{opacity:0}25.60%,41.00%{opacity:1}42.20%{opacity:0}100%{opacity:0}}.a44{animation:a44 20s infinite;}@keyframes a45{0%{opacity:0}42.80%{opacity:0}44.00%,59.40%{opacity:1}60.60%{opacity:0}61.20%{opacity:0}62.40%,77.80%{opacity:1}79.00%{opacity:0}79.60%{opacity:0}80.80%,96.20%{opacity:1}97.40%{opacity:0}100%{opacity:0}}.a45{animation:a45 20s infinite;}@keyframes a46{0%{opacity:0}24.40%{opacity:0}25.60%,41.00%{opacity:1}42.20%{opacity:0}42.80%{opacity:0}44.00%,59.40%{opacity:1}60.60%{opacity:0}61.20%{opacity:0}62.40%,77.80%{opacity:1}79.00%{opacity:0}100%{opacity:0}}.a46{animation:a46 20s infinite;}@keyframes a47{0%{opacity:0}79.60%{opacity:0}80.80%,96.20%{opacity:1}97.40%{opacity:0}100%{opacity:0}}.a47{animation:a47 20s infinite;}}</style>
+<rect x=".5" y=".5" width="879" height="499" rx="10" fill="#0d1117" stroke="#3d444d"/>
+<text x="24" y="34" font-size="17" font-weight="600" text-anchor="start" fill="#f0f6fc">From raw data to working products</text>
+<text x="24" y="86" font-size="14" font-weight="600" text-anchor="start" fill="#f0f6fc">Products</text>
+<g>
+<rect x="128.0" y="52.0" width="139.2" height="58.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="197.6" y="77.0" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">Data and</text>
+<text x="197.6" y="95.0" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">AI platform</text>
+</g>
+<g class="a1" opacity="0">
+<rect x="128.0" y="52.0" width="139.2" height="58.0" rx="7" fill="#12361f" stroke="#3fb950"/>
+<text x="197.6" y="77.0" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">Data and</text>
+<text x="197.6" y="95.0" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">AI platform</text>
+</g>
+<g>
+<rect x="275.2" y="52.0" width="139.2" height="58.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="344.8" y="77.0" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">Security</text>
+<text x="344.8" y="95.0" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">operations AI</text>
+</g>
+<g class="a2" opacity="0">
+<rect x="275.2" y="52.0" width="139.2" height="58.0" rx="7" fill="#12361f" stroke="#3fb950"/>
+<text x="344.8" y="77.0" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">Security</text>
+<text x="344.8" y="95.0" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">operations AI</text>
+</g>
+<g>
+<rect x="422.4" y="52.0" width="139.2" height="58.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="492.0" y="77.0" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">Game recording</text>
+<text x="492.0" y="95.0" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">intelligence</text>
+</g>
+<g class="a3" opacity="0">
+<rect x="422.4" y="52.0" width="139.2" height="58.0" rx="7" fill="#12361f" stroke="#3fb950"/>
+<text x="492.0" y="77.0" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">Game recording</text>
+<text x="492.0" y="95.0" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">intelligence</text>
+</g>
+<g>
+<rect x="569.6" y="52.0" width="139.2" height="58.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="639.2" y="77.0" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">Game worlds</text>
+<text x="639.2" y="95.0" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">for AI</text>
+</g>
+<g class="a4" opacity="0">
+<rect x="569.6" y="52.0" width="139.2" height="58.0" rx="7" fill="#12361f" stroke="#3fb950"/>
+<text x="639.2" y="77.0" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">Game worlds</text>
+<text x="639.2" y="95.0" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">for AI</text>
+</g>
+<g>
+<rect x="716.8" y="52.0" width="139.2" height="58.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="786.4" y="77.0" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">Codecs and</text>
+<text x="786.4" y="95.0" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">training tools</text>
+</g>
+<g class="a5" opacity="0">
+<rect x="716.8" y="52.0" width="139.2" height="58.0" rx="7" fill="#12361f" stroke="#3fb950"/>
+<text x="786.4" y="77.0" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">Codecs and</text>
+<text x="786.4" y="95.0" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">training tools</text>
+</g>
+<text x="24" y="151.0" font-size="14" font-weight="600" text-anchor="start" fill="#f0f6fc">Delivery</text>
+<g>
+<rect x="128.0" y="126.0" width="139.2" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="197.6" y="151.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">BI dashboards</text>
+</g>
+<g class="a6" opacity="0">
+<rect x="128.0" y="126.0" width="139.2" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="197.6" y="151.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">BI dashboards</text>
+</g>
+<g>
+<rect x="275.2" y="126.0" width="155.1" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="352.8" y="151.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Chat and Claude</text>
+</g>
+<g class="a7" opacity="0">
+<rect x="275.2" y="126.0" width="155.1" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="352.8" y="151.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Chat and Claude</text>
+</g>
+<g>
+<rect x="438.3" y="126.0" width="131.2" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="503.9" y="151.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Case reports</text>
+</g>
+<g class="a8" opacity="0">
+<rect x="438.3" y="126.0" width="131.2" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="503.9" y="151.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Case reports</text>
+</g>
+<g>
+<rect x="577.6" y="126.0" width="171.0" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="663.1" y="151.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">APIs and datasets</text>
+</g>
+<g class="a9" opacity="0">
+<rect x="577.6" y="126.0" width="171.0" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="663.1" y="151.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">APIs and datasets</text>
+</g>
+<g>
+<rect x="756.6" y="126.0" width="99.4" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="806.3" y="151.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Packages</text>
+</g>
+<g class="a10" opacity="0">
+<rect x="756.6" y="126.0" width="99.4" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="806.3" y="151.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Packages</text>
+</g>
+<text x="24" y="204.0" font-size="14" font-weight="600" text-anchor="start" fill="#f0f6fc">Control</text>
+<g>
+<rect x="128.0" y="179.0" width="188.8" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="222.4" y="204.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Guards in code</text>
+</g>
+<g class="a11" opacity="0">
+<rect x="128.0" y="179.0" width="188.8" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="222.4" y="204.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Guards in code</text>
+</g>
+<g>
+<rect x="324.8" y="179.0" width="137.7" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="393.6" y="204.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Test sets</text>
+</g>
+<g class="a12" opacity="0">
+<rect x="324.8" y="179.0" width="137.7" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="393.6" y="204.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Test sets</text>
+</g>
+<g>
+<rect x="470.5" y="179.0" width="188.8" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="564.9" y="204.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Quality checks</text>
+</g>
+<g class="a13" opacity="0">
+<rect x="470.5" y="179.0" width="188.8" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="564.9" y="204.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Quality checks</text>
+</g>
+<g>
+<rect x="667.2" y="179.0" width="188.8" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="761.6" y="204.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Human decision</text>
+</g>
+<g class="a14" opacity="0">
+<rect x="667.2" y="179.0" width="188.8" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="761.6" y="204.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Human decision</text>
+</g>
+<text x="24" y="281.0" font-size="14" font-weight="600" text-anchor="start" fill="#f0f6fc">Intelligence</text>
+<g>
+<rect x="128.0" y="232.0" width="113.4" height="88.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="184.7" y="309.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">LLM agents</text>
+</g>
+<g class="a15" opacity="0">
+<rect x="128.0" y="232.0" width="113.4" height="88.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="184.7" y="309.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">LLM agents</text>
+</g>
+<path d="M184.6818181818182 264L154.6818181818182 278" fill="none" stroke="#9198a1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M184.6818181818182 264L214.6818181818182 278" fill="none" stroke="#9198a1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M184.6818181818182 264L184.6818181818182 248" fill="none" stroke="#9198a1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<circle class="a16" cx="154.7" cy="278.0" r="5" fill="#db6d28"/>
+<circle class="a17" cx="214.7" cy="278.0" r="5" fill="#db6d28"/>
+<circle class="a18" cx="184.7" cy="248.0" r="5" fill="#db6d28"/>
+<circle cx="184.7" cy="264.0" r="8" fill="#4493f8"/>
+<g>
+<rect x="249.4" y="232.0" width="58.6" height="88.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="278.7" y="309.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">RAG</text>
+</g>
+<g class="a19" opacity="0">
+<rect x="249.4" y="232.0" width="58.6" height="88.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="278.7" y="309.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">RAG</text>
+</g>
+<rect x="256.7" y="248.0" width="22.0" height="8.0" rx="2" fill="#3d444d"/>
+<rect x="256.7" y="260.0" width="22.0" height="8.0" rx="2" fill="#4493f8"/>
+<rect x="256.7" y="272.0" width="22.0" height="8.0" rx="2" fill="#3d444d"/>
+<circle cx="290.7" cy="262.0" r="8" fill="#151b23"/>
+<path class="a20" d="M290.6818181818182 254a8 8 0 1 0 .1 0M296.6818181818182 268l6 6" fill="none" stroke="#db6d28" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<g>
+<rect x="316.0" y="232.0" width="160.3" height="88.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="396.1" y="309.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Machine learning</text>
+</g>
+<g class="a21" opacity="0">
+<rect x="316.0" y="232.0" width="160.3" height="88.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="396.1" y="309.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Machine learning</text>
+</g>
+<circle class="a22" cx="362.1" cy="256.0" r="3" fill="#4493f8"/>
+<circle class="a22" cx="371.1" cy="260.0" r="3" fill="#4493f8"/>
+<circle class="a22" cx="354.1" cy="261.0" r="3" fill="#4493f8"/>
+<circle class="a22" cx="366.1" cy="248.0" r="3" fill="#4493f8"/>
+<circle class="a22" cx="357.1" cy="251.0" r="3" fill="#4493f8"/>
+<circle class="a22" cx="375.1" cy="252.0" r="3" fill="#4493f8"/>
+<circle class="a23" cx="428.1" cy="258.0" r="3" fill="#db6d28"/>
+<circle class="a23" cx="437.1" cy="262.0" r="3" fill="#db6d28"/>
+<circle class="a23" cx="420.1" cy="263.0" r="3" fill="#db6d28"/>
+<circle class="a23" cx="432.1" cy="250.0" r="3" fill="#db6d28"/>
+<circle class="a23" cx="423.1" cy="253.0" r="3" fill="#db6d28"/>
+<circle class="a23" cx="441.1" cy="254.0" r="3" fill="#db6d28"/>
+<circle class="a24" cx="396.1" cy="276.0" r="3" fill="#3fb950"/>
+<circle class="a24" cx="405.1" cy="280.0" r="3" fill="#3fb950"/>
+<circle class="a24" cx="388.1" cy="281.0" r="3" fill="#3fb950"/>
+<circle class="a24" cx="400.1" cy="268.0" r="3" fill="#3fb950"/>
+<circle class="a24" cx="391.1" cy="271.0" r="3" fill="#3fb950"/>
+<circle class="a24" cx="409.1" cy="272.0" r="3" fill="#3fb950"/>
+<g>
+<rect x="484.3" y="232.0" width="152.5" height="88.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="560.5" y="309.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Neural networks</text>
+</g>
+<g class="a25" opacity="0">
+<rect x="484.3" y="232.0" width="152.5" height="88.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="560.5" y="309.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Neural networks</text>
+</g>
+<path d="M526.5 250L560.5 245" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526.5 250L560.5 258" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526.5 250L560.5 271" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526.5 250L560.5 284" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526.5 264L560.5 245" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526.5 264L560.5 258" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526.5 264L560.5 271" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526.5 264L560.5 284" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526.5 278L560.5 245" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526.5 278L560.5 258" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526.5 278L560.5 271" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526.5 278L560.5 284" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M560.5 245L594.5 256" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M560.5 245L594.5 272" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M560.5 258L594.5 256" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M560.5 258L594.5 272" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M560.5 271L594.5 256" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M560.5 271L594.5 272" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M560.5 284L594.5 256" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M560.5 284L594.5 272" fill="none" stroke="#3d444d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<circle class="a26" cx="526.5" cy="250.0" r="4.2" fill="#4493f8"/>
+<circle class="a26" cx="526.5" cy="264.0" r="4.2" fill="#4493f8"/>
+<circle class="a26" cx="526.5" cy="278.0" r="4.2" fill="#4493f8"/>
+<circle class="a27" cx="560.5" cy="245.0" r="4.2" fill="#4493f8"/>
+<circle class="a27" cx="560.5" cy="258.0" r="4.2" fill="#4493f8"/>
+<circle class="a27" cx="560.5" cy="271.0" r="4.2" fill="#4493f8"/>
+<circle class="a27" cx="560.5" cy="284.0" r="4.2" fill="#4493f8"/>
+<circle class="a28" cx="594.5" cy="256.0" r="4.2" fill="#4493f8"/>
+<circle class="a28" cx="594.5" cy="272.0" r="4.2" fill="#4493f8"/>
+<g>
+<rect x="644.7" y="232.0" width="89.9" height="88.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="689.7" y="309.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Signals</text>
+</g>
+<g class="a29" opacity="0">
+<rect x="644.7" y="232.0" width="89.9" height="88.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="689.7" y="309.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Signals</text>
+</g>
+<path class="a30" d="M657.7 264.0L658.7 263.8L659.7 263.4L660.7 263.1L661.7 262.9L662.7 262.8L663.7 263.0L664.7 263.6L665.7 264.5L666.7 265.6L667.7 266.8L668.7 267.7L669.7 268.0L670.7 267.6L671.7 266.2L672.7 263.9L673.7 261.0L674.7 258.1L675.7 255.7L676.7 254.6L677.7 255.2L678.7 257.6L679.7 261.8L680.7 267.0L681.7 272.3L682.7 276.6L683.7 279.0L684.7 278.7L685.7 275.6L686.7 270.2L687.7 263.4L688.7 256.6L689.7 251.0L690.7 247.7L691.7 247.4L692.7 250.1L693.7 255.1L694.7 261.4L695.7 267.7L696.7 272.9L697.7 276.1L698.7 276.8L699.7 275.3L700.7 271.9L701.7 267.7L702.7 263.5L703.7 260.1L704.7 257.9L705.7 257.2L706.7 257.8L707.7 259.4L708.7 261.4L709.7 263.4L710.7 265.0L711.7 266.0L712.7 266.4L713.7 266.3L714.7 265.8L715.7 265.1L716.7 264.5L717.7 263.9L718.7 263.6L719.7 263.4L720.7 263.4L721.7 263.5" fill="none" stroke="#db6d28" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+<g>
+<rect x="742.6" y="232.0" width="113.4" height="88.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="799.3" y="309.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Statistics</text>
+</g>
+<g class="a31" opacity="0">
+<rect x="742.6" y="232.0" width="113.4" height="88.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="799.3" y="309.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Statistics</text>
+</g>
+<circle cx="763.3" cy="283.0" r="2.6" fill="#9198a1"/>
+<circle cx="769.3" cy="269.7" r="2.6" fill="#9198a1"/>
+<circle cx="775.3" cy="276.4" r="2.6" fill="#9198a1"/>
+<circle cx="781.3" cy="269.1" r="2.6" fill="#9198a1"/>
+<circle cx="787.3" cy="275.8" r="2.6" fill="#9198a1"/>
+<circle cx="793.3" cy="261.5" r="2.6" fill="#9198a1"/>
+<circle cx="799.3" cy="263.2" r="2.6" fill="#9198a1"/>
+<circle cx="805.3" cy="267.9" r="2.6" fill="#9198a1"/>
+<circle cx="811.3" cy="252.6" r="2.6" fill="#9198a1"/>
+<circle cx="817.3" cy="259.3" r="2.6" fill="#9198a1"/>
+<circle cx="823.3" cy="259.0" r="2.6" fill="#9198a1"/>
+<circle cx="829.3" cy="248.7" r="2.6" fill="#9198a1"/>
+<circle cx="835.3" cy="251.4" r="2.6" fill="#9198a1"/>
+<path class="a32" d="M761.3181818181818 279L837.3181818181818 249" fill="none" stroke="#4493f8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="24" y="358.0" font-size="14" font-weight="600" text-anchor="start" fill="#f0f6fc">Meaning</text>
+<g>
+<rect x="128.0" y="333.0" width="160.8" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="208.4" y="358.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Semantic layer</text>
+</g>
+<g class="a33" opacity="0">
+<rect x="128.0" y="333.0" width="160.8" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="208.4" y="358.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Semantic layer</text>
+</g>
+<g>
+<rect x="296.8" y="333.0" width="160.8" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="377.2" y="358.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Knowledge base</text>
+</g>
+<g class="a34" opacity="0">
+<rect x="296.8" y="333.0" width="160.8" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="377.2" y="358.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Knowledge base</text>
+</g>
+<g>
+<rect x="465.6" y="333.0" width="204.2" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="567.7" y="358.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Labels and features</text>
+</g>
+<g class="a35" opacity="0">
+<rect x="465.6" y="333.0" width="204.2" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="567.7" y="358.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Labels and features</text>
+</g>
+<g>
+<rect x="677.8" y="333.0" width="178.2" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="766.9" y="358.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Prediction rules</text>
+</g>
+<g class="a36" opacity="0">
+<rect x="677.8" y="333.0" width="178.2" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="766.9" y="358.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Prediction rules</text>
+</g>
+<text x="24" y="411.0" font-size="14" font-weight="600" text-anchor="start" fill="#f0f6fc">Data</text>
+<g>
+<rect x="128.0" y="386.0" width="153.3" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="204.6" y="411.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Pipelines</text>
+</g>
+<g class="a37" opacity="0">
+<rect x="128.0" y="386.0" width="153.3" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="204.6" y="411.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Pipelines</text>
+</g>
+<g>
+<rect x="289.3" y="386.0" width="153.3" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="365.9" y="411.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Data lake</text>
+</g>
+<g class="a38" opacity="0">
+<rect x="289.3" y="386.0" width="153.3" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="365.9" y="411.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Data lake</text>
+</g>
+<g>
+<rect x="450.6" y="386.0" width="210.1" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="555.6" y="411.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Data warehouse</text>
+</g>
+<g class="a39" opacity="0">
+<rect x="450.6" y="386.0" width="210.1" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="555.6" y="411.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Data warehouse</text>
+</g>
+<g>
+<rect x="668.6" y="386.0" width="187.4" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="762.3" y="411.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Exact replay</text>
+</g>
+<g class="a40" opacity="0">
+<rect x="668.6" y="386.0" width="187.4" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="762.3" y="411.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Exact replay</text>
+</g>
+<text x="24" y="464.0" font-size="14" font-weight="600" text-anchor="start" fill="#f0f6fc">Sources</text>
+<g>
+<rect x="128.0" y="439.0" width="71.8" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="163.9" y="464.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Events</text>
+</g>
+<g class="a41" opacity="0">
+<rect x="128.0" y="439.0" width="71.8" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="163.9" y="464.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Events</text>
+</g>
+<g>
+<rect x="207.8" y="439.0" width="85.4" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="250.5" y="464.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Payments</text>
+</g>
+<g class="a42" opacity="0">
+<rect x="207.8" y="439.0" width="85.4" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="250.5" y="464.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Payments</text>
+</g>
+<g>
+<rect x="301.2" y="439.0" width="92.3" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="347.3" y="464.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Marketing</text>
+</g>
+<g class="a43" opacity="0">
+<rect x="301.2" y="439.0" width="92.3" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="347.3" y="464.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Marketing</text>
+</g>
+<g>
+<rect x="401.4" y="439.0" width="71.8" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="437.3" y="464.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Alerts</text>
+</g>
+<g class="a44" opacity="0">
+<rect x="401.4" y="439.0" width="71.8" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="437.3" y="464.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Alerts</text>
+</g>
+<g>
+<rect x="481.2" y="439.0" width="112.8" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="537.6" y="464.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Video, audio</text>
+</g>
+<g class="a45" opacity="0">
+<rect x="481.2" y="439.0" width="112.8" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="537.6" y="464.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Video, audio</text>
+</g>
+<g>
+<rect x="602.0" y="439.0" width="126.4" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="665.2" y="464.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Input, network</text>
+</g>
+<g class="a46" opacity="0">
+<rect x="602.0" y="439.0" width="126.4" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="665.2" y="464.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Input, network</text>
+</g>
+<g>
+<rect x="736.4" y="439.0" width="119.6" height="40.0" rx="7" fill="#151b23" stroke="#3d444d"/>
+<text x="796.2" y="464.0" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">Model weights</text>
+</g>
+<g class="a47" opacity="0">
+<rect x="736.4" y="439.0" width="119.6" height="40.0" rx="7" fill="#0c2d52" stroke="#4493f8"/>
+<text x="796.2" y="464.0" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">Model weights</text>
+</g>
+</svg>
