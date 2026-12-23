@@ -234,6 +234,7 @@ surfaces transferred from photographs; a language model with 124M parameters tra
 |---|---|---|
 | [**mlcodec**](https://github.com/sofffik/mlcodec) | Lossless compression of model weights, checkpoints, fine-tunes and GGUF repositories | 109 GB of public GGUF repositories reduced to **14.6 %**, given the original float weights; Hugging Face Xet: 81.3 %. BLOOM-176B checkpoints saved 1,000 steps apart: **32 %** |
 | [**mlcodec-replay**](https://github.com/sofffik/mlcodec-replay) | Bit-exact rollback to any step of a PyTorch training run | **0.92 bytes** per parameter for each BF16 step, against 12 for a full checkpoint |
+| [**mlcodec-auto**](https://github.com/sofffik/mlcodec-auto) | Finds the formulas that connect the columns of a table, from the numbers alone | **52 of 89** documented formulas named on 14 tables it had never seen; the published tools Virtual and TaCLe: 16 and 13. First unseen test: 31 of 118 |
 | [**dsc-core**](https://github.com/sofffik/dsc-core) | GRPO and full fine-tuning of language models on small GPUs | **1.9 times less** GPU memory for a GRPO step than the usual trainer with the same SGD update: 1.76 against 3.38 GiB |
 | [**ffmpeg-dcx**](https://github.com/sofffik/ffmpeg-dcx) | Lossless video, audio and float depth codecs for FFmpeg | Video **4-6 % smaller** than x264 in its slowest lossless preset, on 14 clips in 1080p |
 
@@ -312,7 +313,7 @@ breaks. Replay goes back to step 100, where the weights and the optimizer are th
 
 ## Licensing
 
-dsc-core is open source under Apache-2.0, and ffmpeg-dcx under GPL-2.0-or-later or a commercial licence. mlcodec and
-mlcodec-replay are free for noncommercial use. For commercial licences, open an issue in the project's repository.
+dsc-core is open source under Apache-2.0, and ffmpeg-dcx under GPL-2.0-or-later or a commercial licence. mlcodec,
+mlcodec-replay and mlcodec-auto are free for noncommercial use. For commercial licences, open an issue in the project's repository.
 
 <sub>Code is written with AI coding assistants under my direction.</sub>
