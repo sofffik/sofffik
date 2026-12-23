@@ -40,6 +40,37 @@ mother of four.
 
 The repositories whose names end in `-runner` only run automated benchmarks.
 
+## Video and audio codecs
+
+### Video: dcxv
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./video-codec-dark.svg">
+  <img src="./video-codec-light.svg" width="880" alt="Lossless video codec dcxv: every block of a frame is predicted from its own frame or from a shifted block of the previous frame. Only the difference is stored, and the decoder gets the same frame back bit for bit. x264 in its slowest lossless preset needs 5.8 percent more space on 14 clips.">
+</picture>
+
+A film changes little from one frame to the next. dcxv finds where every block of the picture was in the previous frame, or
+predicts it from its own frame, and stores only the difference. The decoder repeats the prediction and gets the same video back,
+bit for bit.
+
+- **Size:** files 4-6 % smaller than with x264 in its slowest lossless preset, on 14 clips in 1080p.
+- **Speed:** on one thread of an Intel server it decodes faster than x264 in its fastest lossless preset on all 14 clips, on AMD on 9
+  of 14. That x264 preset and FFV1 encode faster.
+
+### Audio: dcxa
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./audio-codec-dark.svg">
+  <img src="./audio-codec-light.svg" width="880" alt="Lossless audio codec dcxa: adaptive filters learn from the samples already heard and predict the next one, and one channel helps to predict the other. Only the small error is stored; the decoder repeats the same learning. On 16 songs FLAC needs 3 percent and WavPack 1.5 percent more space; Monkey's Audio 0.8 percent less.">
+</picture>
+
+dcxa learns to predict the next sample from the sound it has already decoded, and learns again every 64 samples. One stereo channel
+helps to predict the other. Only the error is stored. The decoder repeats the same learning, so the file needs no
+description of the predictor.
+
+- **Size:** smaller than FLAC and WavPack on all 16 test songs. Monkey's Audio is 0.8 % smaller.
+- **Speed:** the learning costs time, and FLAC decodes 4.5 times faster.
+
 ## How they work
 
 <picture>
