@@ -1,7 +1,6 @@
 # Sofia
 
-**I design and build data and AI systems, from the mathematics to the working product.** I have worked in data and
-operations research for 25 years, as a statistician, a machine learning lead, a head of data and an architect. I am also a
+**I design and build data and AI systems, from the mathematics to the working product.**  25 years in DATA END TO END . I am also a
 mother of four.
 
 <picture>
