@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="262" viewBox="0 0 880 262" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img" aria-label="dsc-core: the usual trainer runs the prompt again for each of 8 answers, 18,432 positions and 3.38 GiB. DSC Core runs the shared prompt once, 4,096 positions and 1.76 GiB, with the same SGD update."><style>@media (prefers-reduced-motion:no-preference){@keyframes a1{0%,5%{opacity:1}7%,9.0%{opacity:0.06}12.0%,100%{opacity:1}}.a1{animation:a1 9s infinite;}@keyframes a2{0%,5%{opacity:1}7%,17.0%{opacity:0.06}20.0%,100%{opacity:1}}.a2{animation:a2 9s infinite;}@keyframes a3{0%,5%{opacity:1}7%,16.0%{opacity:0.06}19.0%,100%{opacity:1}}.a3{animation:a3 9s infinite;}@keyframes a4{0%,5%{opacity:1}7%,17.6%{opacity:0.06}20.6%,100%{opacity:1}}.a4{animation:a4 9s infinite;}@keyframes a5{0%,5%{opacity:1}7%,23.0%{opacity:0.06}26.0%,100%{opacity:1}}.a5{animation:a5 9s infinite;}@keyframes a6{0%,5%{opacity:1}7%,18.2%{opacity:0.06}21.2%,100%{opacity:1}}.a6{animation:a6 9s infinite;}@keyframes a7{0%,5%{opacity:1}7%,30.0%{opacity:0.06}33.0%,100%{opacity:1}}.a7{animation:a7 9s infinite;}@keyframes a8{0%,5%{opacity:1}7%,18.8%{opacity:0.06}21.8%,100%{opacity:1}}.a8{animation:a8 9s infinite;}@keyframes a9{0%,5%{opacity:1}7%,37.0%{opacity:0.06}40.0%,100%{opacity:1}}.a9{animation:a9 9s infinite;}@keyframes a10{0%,5%{opacity:1}7%,19.4%{opacity:0.06}22.4%,100%{opacity:1}}.a10{animation:a10 9s infinite;}@keyframes a11{0%,5%{opacity:1}7%,44.0%{opacity:0.06}47.0%,100%{opacity:1}}.a11{animation:a11 9s infinite;}@keyframes a12{0%,5%{opacity:1}7%,20.0%{opacity:0.06}23.0%,100%{opacity:1}}.a12{animation:a12 9s infinite;}@keyframes a13{0%,5%{opacity:1}7%,51.0%{opacity:0.06}54.0%,100%{opacity:1}}.a13{animation:a13 9s infinite;}@keyframes a14{0%,5%{opacity:1}7%,20.6%{opacity:0.06}23.6%,100%{opacity:1}}.a14{animation:a14 9s infinite;}@keyframes a15{0%,5%{opacity:1}7%,58.0%{opacity:0.06}61.0%,100%{opacity:1}}.a15{animation:a15 9s infinite;}@keyframes a16{0%,5%{opacity:1}7%,21.2%{opacity:0.06}24.2%,100%{opacity:1}}.a16{animation:a16 9s infinite;}@keyframes a17{0%,5%{opacity:1}7%,9.0%{opacity:0.06}12.0%,100%{opacity:1}}.a17{animation:a17 9s infinite;}}</style>
+<rect x=".5" y=".5" width="879" height="261" rx="10" fill="#0d1117" stroke="#3d444d"/>
+<text x="24" y="34" font-size="17" font-weight="600" text-anchor="start" fill="#f0f6fc">dsc-core: one prompt, eight answers</text>
+<text x="24" y="62" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Usual trainer: the prompt runs 8 times</text>
+<text x="464" y="62" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">DSC Core: the prompt runs once</text>
+<rect class="a1" x="24.0" y="74.0" width="296.0" height="11.0" rx="2" fill="#9198a1"/>
+<rect class="a1" x="324.0" y="74.0" width="60.0" height="11.0" rx="2" fill="#db6d28"/>
+<rect class="a2" x="774.0" y="74.0" width="60.0" height="11.0" rx="2" fill="#db6d28"/>
+<rect class="a3" x="24.0" y="89.0" width="296.0" height="11.0" rx="2" fill="#9198a1"/>
+<rect class="a3" x="324.0" y="89.0" width="60.0" height="11.0" rx="2" fill="#db6d28"/>
+<rect class="a4" x="774.0" y="89.0" width="60.0" height="11.0" rx="2" fill="#db6d28"/>
+<rect class="a5" x="24.0" y="104.0" width="296.0" height="11.0" rx="2" fill="#9198a1"/>
+<rect class="a5" x="324.0" y="104.0" width="60.0" height="11.0" rx="2" fill="#db6d28"/>
+<rect class="a6" x="774.0" y="104.0" width="60.0" height="11.0" rx="2" fill="#db6d28"/>
+<rect class="a7" x="24.0" y="119.0" width="296.0" height="11.0" rx="2" fill="#9198a1"/>
+<rect class="a7" x="324.0" y="119.0" width="60.0" height="11.0" rx="2" fill="#db6d28"/>
+<rect class="a8" x="774.0" y="119.0" width="60.0" height="11.0" rx="2" fill="#db6d28"/>
+<rect class="a9" x="24.0" y="134.0" width="296.0" height="11.0" rx="2" fill="#9198a1"/>
+<rect class="a9" x="324.0" y="134.0" width="60.0" height="11.0" rx="2" fill="#db6d28"/>
+<rect class="a10" x="774.0" y="134.0" width="60.0" height="11.0" rx="2" fill="#db6d28"/>
+<rect class="a11" x="24.0" y="149.0" width="296.0" height="11.0" rx="2" fill="#9198a1"/>
+<rect class="a11" x="324.0" y="149.0" width="60.0" height="11.0" rx="2" fill="#db6d28"/>
+<rect class="a12" x="774.0" y="149.0" width="60.0" height="11.0" rx="2" fill="#db6d28"/>
+<rect class="a13" x="24.0" y="164.0" width="296.0" height="11.0" rx="2" fill="#9198a1"/>
+<rect class="a13" x="324.0" y="164.0" width="60.0" height="11.0" rx="2" fill="#db6d28"/>
+<rect class="a14" x="774.0" y="164.0" width="60.0" height="11.0" rx="2" fill="#db6d28"/>
+<rect class="a15" x="24.0" y="179.0" width="296.0" height="11.0" rx="2" fill="#9198a1"/>
+<rect class="a15" x="324.0" y="179.0" width="60.0" height="11.0" rx="2" fill="#db6d28"/>
+<rect class="a16" x="774.0" y="179.0" width="60.0" height="11.0" rx="2" fill="#db6d28"/>
+<rect class="a17" x="464.0" y="74.0" width="296.0" height="116.0" rx="4" fill="#0c2d52" stroke="#4493f8"/>
+<text x="612" y="137" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">prompt</text>
+<rect x="24.0" y="203.0" width="11.0" height="11.0" rx="2" fill="#9198a1"/>
+<text x="41" y="213" font-size="13" font-weight="400" text-anchor="start" fill="#9198a1">prompt</text>
+<rect x="100.0" y="203.0" width="11.0" height="11.0" rx="2" fill="#db6d28"/>
+<text x="117" y="213" font-size="13" font-weight="400" text-anchor="start" fill="#9198a1">answer</text>
+<text x="24" y="243" font-size="15" font-weight="600" text-anchor="start" fill="#f0f6fc">3.38 GiB, 18,432 positions</text>
+<text x="464" y="243" font-size="15" font-weight="600" text-anchor="start" fill="#f0f6fc">1.76 GiB, 4,096 positions</text>
+<text x="660" y="243" font-size="13" font-weight="400" text-anchor="start" fill="#9198a1">(same SGD update)</text>
+</svg>

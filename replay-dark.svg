@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="214" viewBox="0 0 880 214" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img" aria-label="mlcodec-replay: one full copy at the start, then a small file for every training step. To go back to step 5, Replay starts from the full copy and repeats steps 1 to 5; the result is the same bit for bit. A full copy takes 12 bytes per parameter, a step 0.92."><style>@media (prefers-reduced-motion:no-preference){@keyframes a1{0%,5%{opacity:1}7%,9.0%{opacity:0.08}12.0%,100%{opacity:1}}.a1{animation:a1 9s infinite;}@keyframes a2{0%,5%{opacity:1}7%,9.0%{opacity:0.08}12.0%,100%{opacity:1}}.a2{animation:a2 9s infinite;}@keyframes a3{0%,5%{opacity:1}7%,62.0%{opacity:0}65.0%,100%{opacity:1}}.a3{animation:a3 9s infinite;}@keyframes a4{0%,5%{opacity:1}7%,12.0%{opacity:0.08}15.0%,100%{opacity:1}}.a4{animation:a4 9s infinite;}@keyframes a5{0%,5%{opacity:1}7%,12.0%{opacity:0.08}15.0%,100%{opacity:1}}.a5{animation:a5 9s infinite;}@keyframes a6{0%,5%{opacity:1}7%,66.0%{opacity:0}69.0%,100%{opacity:1}}.a6{animation:a6 9s infinite;}@keyframes a7{0%,5%{opacity:1}7%,15.0%{opacity:0.08}18.0%,100%{opacity:1}}.a7{animation:a7 9s infinite;}@keyframes a8{0%,5%{opacity:1}7%,15.0%{opacity:0.08}18.0%,100%{opacity:1}}.a8{animation:a8 9s infinite;}@keyframes a9{0%,5%{opacity:1}7%,70.0%{opacity:0}73.0%,100%{opacity:1}}.a9{animation:a9 9s infinite;}@keyframes a10{0%,5%{opacity:1}7%,18.0%{opacity:0.08}21.0%,100%{opacity:1}}.a10{animation:a10 9s infinite;}@keyframes a11{0%,5%{opacity:1}7%,18.0%{opacity:0.08}21.0%,100%{opacity:1}}.a11{animation:a11 9s infinite;}@keyframes a12{0%,5%{opacity:1}7%,74.0%{opacity:0}77.0%,100%{opacity:1}}.a12{animation:a12 9s infinite;}@keyframes a13{0%,5%{opacity:1}7%,21.0%{opacity:0.08}24.0%,100%{opacity:1}}.a13{animation:a13 9s infinite;}@keyframes a14{0%,5%{opacity:1}7%,21.0%{opacity:0.08}24.0%,100%{opacity:1}}.a14{animation:a14 9s infinite;}@keyframes a15{0%,5%{opacity:1}7%,78.0%{opacity:0}81.0%,100%{opacity:1}}.a15{animation:a15 9s infinite;}@keyframes a16{0%,5%{opacity:1}7%,24.0%{opacity:0.08}27.0%,100%{opacity:1}}.a16{animation:a16 9s infinite;}@keyframes a17{0%,5%{opacity:1}7%,24.0%{opacity:0.08}27.0%,100%{opacity:1}}.a17{animation:a17 9s infinite;}@keyframes a18{0%,5%{opacity:1}7%,27.0%{opacity:0.08}30.0%,100%{opacity:1}}.a18{animation:a18 9s infinite;}@keyframes a19{0%,5%{opacity:1}7%,27.0%{opacity:0.08}30.0%,100%{opacity:1}}.a19{animation:a19 9s infinite;}@keyframes a20{0%,5%{opacity:1}7%,30.0%{opacity:0.08}33.0%,100%{opacity:1}}.a20{animation:a20 9s infinite;}@keyframes a21{0%,5%{opacity:1}7%,30.0%{opacity:0.08}33.0%,100%{opacity:1}}.a21{animation:a21 9s infinite;}@keyframes a22{0%,5%{opacity:1}7%,33.0%{opacity:0.08}36.0%,100%{opacity:1}}.a22{animation:a22 9s infinite;}@keyframes a23{0%,5%{opacity:1}7%,33.0%{opacity:0.08}36.0%,100%{opacity:1}}.a23{animation:a23 9s infinite;}@keyframes a24{0%,5%{opacity:1}7%,36.0%{opacity:0.08}39.0%,100%{opacity:1}}.a24{animation:a24 9s infinite;}@keyframes a25{0%,5%{opacity:1}7%,36.0%{opacity:0.08}39.0%,100%{opacity:1}}.a25{animation:a25 9s infinite;}@keyframes a26{0%,5%{opacity:1}7%,39.0%{opacity:0.08}42.0%,100%{opacity:1}}.a26{animation:a26 9s infinite;}@keyframes a27{0%,5%{opacity:1}7%,39.0%{opacity:0.08}42.0%,100%{opacity:1}}.a27{animation:a27 9s infinite;}@keyframes a28{0%,5%{opacity:1}7%,42.0%{opacity:0.08}45.0%,100%{opacity:1}}.a28{animation:a28 9s infinite;}@keyframes a29{0%,5%{opacity:1}7%,42.0%{opacity:0.08}45.0%,100%{opacity:1}}.a29{animation:a29 9s infinite;}@keyframes a30{0%,5%{stroke-dashoffset:0}7%,48.0%{stroke-dashoffset:1}60.0%,100%{stroke-dashoffset:0}}.a30{animation:a30 9s infinite;stroke-dasharray:1}@keyframes a31{0%,5%{opacity:1}7%,59.0%{opacity:0}62.0%,100%{opacity:1}}.a31{animation:a31 9s infinite;}}</style>
+<rect x=".5" y=".5" width="879" height="213" rx="10" fill="#0d1117" stroke="#3d444d"/>
+<text x="24" y="34" font-size="17" font-weight="600" text-anchor="start" fill="#f0f6fc">mlcodec-replay: go back to any training step</text>
+<rect x="24.0" y="62.0" width="72.0" height="72.0" rx="6" fill="#0c2d52" stroke="#4493f8"/>
+<text x="60" y="95" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">full</text>
+<text x="60" y="113" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f6fc">copy</text>
+<path d="M100 98H812" fill="none" stroke="#3d444d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect class="a1" x="132.0" y="84.0" width="40.0" height="28.0" rx="5" fill="#151b23" stroke="#9198a1"/>
+<text class="a2" x="152" y="103" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">1</text>
+<rect class="a3" x="132.0" y="84.0" width="40.0" height="28.0" rx="5" fill="#12361f" stroke="#3fb950"/>
+<text class="a3" x="152" y="103" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">1</text>
+<rect class="a4" x="190.0" y="84.0" width="40.0" height="28.0" rx="5" fill="#151b23" stroke="#9198a1"/>
+<text class="a5" x="210" y="103" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">2</text>
+<rect class="a6" x="190.0" y="84.0" width="40.0" height="28.0" rx="5" fill="#12361f" stroke="#3fb950"/>
+<text class="a6" x="210" y="103" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">2</text>
+<rect class="a7" x="248.0" y="84.0" width="40.0" height="28.0" rx="5" fill="#151b23" stroke="#9198a1"/>
+<text class="a8" x="268" y="103" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">3</text>
+<rect class="a9" x="248.0" y="84.0" width="40.0" height="28.0" rx="5" fill="#12361f" stroke="#3fb950"/>
+<text class="a9" x="268" y="103" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">3</text>
+<rect class="a10" x="306.0" y="84.0" width="40.0" height="28.0" rx="5" fill="#151b23" stroke="#9198a1"/>
+<text class="a11" x="326" y="103" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">4</text>
+<rect class="a12" x="306.0" y="84.0" width="40.0" height="28.0" rx="5" fill="#12361f" stroke="#3fb950"/>
+<text class="a12" x="326" y="103" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">4</text>
+<rect class="a13" x="364.0" y="84.0" width="40.0" height="28.0" rx="5" fill="#151b23" stroke="#9198a1"/>
+<text class="a14" x="384" y="103" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">5</text>
+<rect class="a15" x="364.0" y="84.0" width="40.0" height="28.0" rx="5" fill="#12361f" stroke="#3fb950"/>
+<text class="a15" x="384" y="103" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">5</text>
+<rect class="a16" x="422.0" y="84.0" width="40.0" height="28.0" rx="5" fill="#151b23" stroke="#9198a1"/>
+<text class="a17" x="442" y="103" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">6</text>
+<rect class="a18" x="480.0" y="84.0" width="40.0" height="28.0" rx="5" fill="#151b23" stroke="#9198a1"/>
+<text class="a19" x="500" y="103" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">7</text>
+<rect class="a20" x="538.0" y="84.0" width="40.0" height="28.0" rx="5" fill="#151b23" stroke="#9198a1"/>
+<text class="a21" x="558" y="103" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">8</text>
+<rect class="a22" x="596.0" y="84.0" width="40.0" height="28.0" rx="5" fill="#151b23" stroke="#9198a1"/>
+<text class="a23" x="616" y="103" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">9</text>
+<rect class="a24" x="654.0" y="84.0" width="40.0" height="28.0" rx="5" fill="#151b23" stroke="#9198a1"/>
+<text class="a25" x="674" y="103" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">10</text>
+<rect class="a26" x="712.0" y="84.0" width="40.0" height="28.0" rx="5" fill="#151b23" stroke="#9198a1"/>
+<text class="a27" x="732" y="103" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">11</text>
+<rect class="a28" x="770.0" y="84.0" width="40.0" height="28.0" rx="5" fill="#151b23" stroke="#9198a1"/>
+<text class="a29" x="790" y="103" font-size="13" font-weight="400" text-anchor="middle" fill="#f0f6fc">12</text>
+<path class="a30" d="M790 80C730 46 444 46 384 78" fill="none" stroke="#db6d28" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/>
+<path class="a31" d="M384 82l3 -12 9 8z" fill="#db6d28"/>
+<text x="587.0" y="46" font-size="13" font-weight="600" text-anchor="middle" fill="#db6d28">back to step 5</text>
+<text x="132" y="136" font-size="14" font-weight="600" text-anchor="start" fill="#3fb950">repeat steps 1 to 5: the same model, bit for bit</text>
+<text x="24" y="176" font-size="13" font-weight="400" text-anchor="start" fill="#9198a1">Bytes per parameter</text>
+<text x="24" y="195" font-size="13" font-weight="400" text-anchor="start" fill="#9198a1">(BF16 training)</text>
+<rect x="170.0" y="164.0" width="480.0" height="14.0" rx="3" fill="#9198a1"/>
+<text x="660" y="176" font-size="13" font-weight="400" text-anchor="start" fill="#f0f6fc">12, full copy</text>
+<rect x="170.0" y="184.0" width="36.8" height="14.0" rx="3" fill="#4493f8"/>
+<text x="216" y="196" font-size="13" font-weight="600" text-anchor="start" fill="#f0f6fc">0.92, one step in Replay</text>
+</svg>
