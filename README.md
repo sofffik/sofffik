@@ -31,7 +31,7 @@ mother of four.
 
 | Project | Purpose | Key result |
 |---|---|---|
-| [**mlcodec**](https://github.com/sofffik/mlcodec) | Lossless compression of model weights, checkpoints, fine-tunes and GGUF repositories | 109 GB of public GGUF repositories reduced to **14.6 %**, given the original float weights; Hugging Face Xet: 81.3 % |
+| [**mlcodec**](https://github.com/sofffik/mlcodec) | Lossless compression of model weights, checkpoints, fine-tunes and GGUF repositories | 109 GB of public GGUF repositories reduced to **14.6 %**, given the original float weights; Hugging Face Xet: 81.3 %. BLOOM-176B checkpoints saved 1,000 steps apart: **32 %** |
 | [**mlcodec-replay**](https://github.com/sofffik/mlcodec-replay) | Bit-exact rollback to any step of a PyTorch training run | **0.92 bytes** per parameter for each BF16 step, against 12 for a full checkpoint |
 | [**dsc-core**](https://github.com/sofffik/dsc-core) | GRPO and full fine-tuning of language models on small GPUs | **1.9 times less** GPU memory for a GRPO step than the usual trainer with the same SGD update: 1.76 against 3.38 GiB |
 | [**ffmpeg-dcx**](https://github.com/sofffik/ffmpeg-dcx) | Lossless video, audio and float depth codecs for FFmpeg | Video **4-6 % smaller** than x264 in its slowest lossless preset, on 14 clips in 1080p |
@@ -78,6 +78,21 @@ description of the predictor.
   <img src="./mlcodec-light.svg" width="880" alt="109 GB of public GGUF repositories: Hugging Face Xet stores 81.3 percent, mlcodec 14.6 percent, given the original float weights.">
 </picture>
 
+**mlcodec for training checkpoints.** Training saves the whole model again and again, although it changes little between two saves.
+mlcodec treats checkpoints like the frames of a film: the first is kept in full, and each next one is stored as its difference
+from the one before. The weights and the optimizer state come back bit for bit.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./checkpoints-dark.svg">
+  <img src="./checkpoints-light.svg" width="880" alt="Training saves the whole model again at every checkpoint. mlcodec keeps the first checkpoint in full and stores each next one as a small difference from the one before, and every checkpoint is restored bit for bit. BLOOM-176B checkpoints 1,000 steps apart: 32.2 percent of the original size with mlcodec, 44.8 percent with ZipNN.">
+</picture>
+
+- **Weights:** 32-78 % of the original size, depending on the model and on the steps between saves. This is smaller than the
+  published results of ULPack, the strongest published method I found, on all six rows of its own table.
+- **Full training checkpoint with AdamW state:** 29.5 % when saved after every step, 35.6 % after 10 steps, 41.5 % after 100
+  (Pythia-70m).
+- To open a checkpoint you need the one it was stored against.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./replay-dark.svg">
   <img src="./replay-light.svg" width="880" alt="mlcodec-replay keeps one full copy and a small file for every training step. To go back to step 5 it starts from the full copy and repeats steps 1 to 5; the result is the same bit for bit. A full copy takes 12 bytes per parameter, a step 0.92.">
@@ -98,7 +113,6 @@ breaks. Replay goes back to step 100, where the weights and the optimizer are th
 
 ## More results
 
-- **Training checkpoints:** smaller than the published results of ULPack on all six rows of its own benchmark.
 - **Scientific data:** ERA5 weather fields 36-39 % smaller than with the best pcodec settings.
 - **Numeric tables:** the Silesia star catalogue 5.6 % smaller than with OpenZL trained on that file.
 
