@@ -150,16 +150,17 @@ label is known exactly and nothing has to be estimated from the video.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./video-codec-dark.svg">
-  <img src="./video-codec-light.svg" width="880" alt="Lossless video codec dcxv: every block of a frame is predicted from its own frame or from a shifted block of the previous frame. Only the difference is stored, and the decoder gets the same frame back bit for bit. x264 in its slowest lossless preset needs 5.8 percent more space on 14 clips.">
+  <img src="./video-codec-light.svg" width="880" alt="Lossless video codec dcxv: every block of a frame is predicted from its own frame or from a shifted block of the previous frame. Only the difference is stored, and the decoder gets the same frame back bit for bit. On 14 clips FFV1 with a long GOP needs 5.2 percent more space, and x264 in its slowest lossless preset 5.9 percent more.">
 </picture>
 
 A film changes little from one frame to the next. dcxv finds where every block of the picture was in the previous frame, or
 predicts it from its own frame, and stores only the difference. The decoder repeats the prediction and gets the same video back,
 bit for bit.
 
-- **Size:** files 4-6 % smaller than with x264 in its slowest lossless preset, on 14 clips in 1080p.
-- **Speed:** on one thread of an Intel server it decodes faster than x264 in its fastest lossless preset on all 14 clips, on AMD on 9
-  of 14. That x264 preset and FFV1 encode faster.
+- **Size:** on 14 clips in 1080p, the files of FFV1 with a long GOP are 5.2 % bigger, and those of x264 in its slowest lossless preset 5.9 %.
+  FFV1 is slightly smaller on one of the clips.
+- **Speed:** it decodes 4-9 times faster than FFV1 and about as fast as the fastest lossless preset of x264, or faster. That preset and FFV1 encode
+  faster.
 
 ### Audio: dcxa
 
@@ -236,7 +237,7 @@ surfaces transferred from photographs; a language model with 124M parameters tra
 | [**mlcodec-replay**](https://github.com/sofffik/mlcodec-replay) | Bit-exact rollback to any step of a PyTorch training run | **0.92 bytes** per parameter for each BF16 step, against 12 for a full checkpoint |
 | [**mlcodec-auto**](https://github.com/sofffik/mlcodec-auto) | Finds the formulas that connect the columns of a table, from the numbers alone | **52 of 89** documented formulas named on 14 tables it had never seen; the published tools Virtual and TaCLe: 16 and 13. First unseen test: 31 of 118 |
 | [**dsc-core**](https://github.com/sofffik/dsc-core) | GRPO and full fine-tuning of language models on small GPUs | **1.9 times less** GPU memory for a GRPO step than the usual trainer with the same SGD update: 1.76 against 3.38 GiB |
-| [**ffmpeg-dcx**](https://github.com/sofffik/ffmpeg-dcx) | Lossless video, audio and float depth codecs for FFmpeg | Video **4-6 % smaller** than x264 in its slowest lossless preset, on 14 clips in 1080p |
+| [**ffmpeg-dcx**](https://github.com/sofffik/ffmpeg-dcx) | Lossless video, audio and float depth codecs for FFmpeg | Video files **5 % smaller** than FFV1 and 5-6 % smaller than x264 veryslow, on 14 clips in 1080p |
 
 `pip install mlcodec`
 
