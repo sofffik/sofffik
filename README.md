@@ -9,7 +9,7 @@ training tools for machine learning, video and audio. The tools are written in C
 |---|---|---|
 | [**mlcodec**](https://github.com/sofffik/mlcodec) | Lossless compression of model weights, checkpoints, fine-tunes and GGUF repositories | 109 GB of public GGUF repositories reduced to **14.6 %**, given the original float weights; Hugging Face Xet: 81.3 % |
 | [**mlcodec-replay**](https://github.com/sofffik/mlcodec-replay) | Bit-exact rollback to any step of a PyTorch training run | **0.92 bytes** per parameter for each BF16 step, against 12 for a full checkpoint |
-| [**dsc-core**](https://github.com/sofffik/dsc-core) | GRPO and full fine-tuning of language models on small GPUs | A GRPO step in **1.76 GB**; separate sequences do not fit on the same 6 GB card |
+| [**dsc-core**](https://github.com/sofffik/dsc-core) | GRPO and full fine-tuning of language models on small GPUs | A GRPO step in **1.79 GB**; separate sequences do not fit on the same 6 GB card |
 | [**ffmpeg-dcx**](https://github.com/sofffik/ffmpeg-dcx) | Lossless video, audio and float depth codecs for FFmpeg | Video **9 % smaller** than FFV1, decoded 3-9 times faster |
 
 `pip install mlcodec`
