@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img" aria-label="Animation of the common idea. The data is compared with a prediction made from what is already known. The difference is small, and only the difference is stored. Prediction plus difference gives the original data, bit for bit.">
+<style>
+@media (prefers-reduced-motion:no-preference){.dash{stroke-dasharray:7 5;animation:flow 1s linear infinite}@keyframes flow{to{stroke-dashoffset:-12}}.scan{animation:scan 9s linear infinite}@keyframes scan{0%,8%{transform:translateX(0);opacity:0}10%{opacity:.9}58%{transform:translateX(230px);opacity:.9}60%,100%{transform:translateX(230px);opacity:0}}.b{transform-box:fill-box;transform-origin:center;animation-duration:9s;animation-iteration-count:infinite}
+@keyframes b0{0%,6%{transform:scaleY(1);opacity:1}8%,10.0%{transform:scaleY(.05);opacity:.15}13.0%,100%{transform:scaleY(1);opacity:1}}.b0{animation-name:b0}
+@keyframes b1{0%,6%{transform:scaleY(1);opacity:1}8%,12.1%{transform:scaleY(.05);opacity:.15}15.1%,100%{transform:scaleY(1);opacity:1}}.b1{animation-name:b1}
+@keyframes b2{0%,6%{transform:scaleY(1);opacity:1}8%,14.2%{transform:scaleY(.05);opacity:.15}17.2%,100%{transform:scaleY(1);opacity:1}}.b2{animation-name:b2}
+@keyframes b3{0%,6%{transform:scaleY(1);opacity:1}8%,16.3%{transform:scaleY(.05);opacity:.15}19.3%,100%{transform:scaleY(1);opacity:1}}.b3{animation-name:b3}
+@keyframes b4{0%,6%{transform:scaleY(1);opacity:1}8%,18.3%{transform:scaleY(.05);opacity:.15}21.3%,100%{transform:scaleY(1);opacity:1}}.b4{animation-name:b4}
+@keyframes b5{0%,6%{transform:scaleY(1);opacity:1}8%,20.4%{transform:scaleY(.05);opacity:.15}23.4%,100%{transform:scaleY(1);opacity:1}}.b5{animation-name:b5}
+@keyframes b6{0%,6%{transform:scaleY(1);opacity:1}8%,22.5%{transform:scaleY(.05);opacity:.15}25.5%,100%{transform:scaleY(1);opacity:1}}.b6{animation-name:b6}
+@keyframes b7{0%,6%{transform:scaleY(1);opacity:1}8%,24.6%{transform:scaleY(.05);opacity:.15}27.6%,100%{transform:scaleY(1);opacity:1}}.b7{animation-name:b7}
+@keyframes b8{0%,6%{transform:scaleY(1);opacity:1}8%,26.7%{transform:scaleY(.05);opacity:.15}29.7%,100%{transform:scaleY(1);opacity:1}}.b8{animation-name:b8}
+@keyframes b9{0%,6%{transform:scaleY(1);opacity:1}8%,28.8%{transform:scaleY(.05);opacity:.15}31.8%,100%{transform:scaleY(1);opacity:1}}.b9{animation-name:b9}
+@keyframes b10{0%,6%{transform:scaleY(1);opacity:1}8%,30.9%{transform:scaleY(.05);opacity:.15}33.9%,100%{transform:scaleY(1);opacity:1}}.b10{animation-name:b10}
+@keyframes b11{0%,6%{transform:scaleY(1);opacity:1}8%,33.0%{transform:scaleY(.05);opacity:.15}36.0%,100%{transform:scaleY(1);opacity:1}}.b11{animation-name:b11}
+@keyframes b12{0%,6%{transform:scaleY(1);opacity:1}8%,35.0%{transform:scaleY(.05);opacity:.15}38.0%,100%{transform:scaleY(1);opacity:1}}.b12{animation-name:b12}
+@keyframes b13{0%,6%{transform:scaleY(1);opacity:1}8%,37.1%{transform:scaleY(.05);opacity:.15}40.1%,100%{transform:scaleY(1);opacity:1}}.b13{animation-name:b13}
+@keyframes b14{0%,6%{transform:scaleY(1);opacity:1}8%,39.2%{transform:scaleY(.05);opacity:.15}42.2%,100%{transform:scaleY(1);opacity:1}}.b14{animation-name:b14}
+@keyframes b15{0%,6%{transform:scaleY(1);opacity:1}8%,41.3%{transform:scaleY(.05);opacity:.15}44.3%,100%{transform:scaleY(1);opacity:1}}.b15{animation-name:b15}
+@keyframes b16{0%,6%{transform:scaleY(1);opacity:1}8%,43.4%{transform:scaleY(.05);opacity:.15}46.4%,100%{transform:scaleY(1);opacity:1}}.b16{animation-name:b16}
+@keyframes b17{0%,6%{transform:scaleY(1);opacity:1}8%,45.5%{transform:scaleY(.05);opacity:.15}48.5%,100%{transform:scaleY(1);opacity:1}}.b17{animation-name:b17}
+@keyframes b18{0%,6%{transform:scaleY(1);opacity:1}8%,47.6%{transform:scaleY(.05);opacity:.15}50.6%,100%{transform:scaleY(1);opacity:1}}.b18{animation-name:b18}
+@keyframes b19{0%,6%{transform:scaleY(1);opacity:1}8%,49.7%{transform:scaleY(.05);opacity:.15}52.7%,100%{transform:scaleY(1);opacity:1}}.b19{animation-name:b19}
+@keyframes b20{0%,6%{transform:scaleY(1);opacity:1}8%,51.7%{transform:scaleY(.05);opacity:.15}54.7%,100%{transform:scaleY(1);opacity:1}}.b20{animation-name:b20}
+@keyframes b21{0%,6%{transform:scaleY(1);opacity:1}8%,53.8%{transform:scaleY(.05);opacity:.15}56.8%,100%{transform:scaleY(1);opacity:1}}.b21{animation-name:b21}
+@keyframes b22{0%,6%{transform:scaleY(1);opacity:1}8%,55.9%{transform:scaleY(.05);opacity:.15}58.9%,100%{transform:scaleY(1);opacity:1}}.b22{animation-name:b22}
+@keyframes b23{0%,6%{transform:scaleY(1);opacity:1}8%,58.0%{transform:scaleY(.05);opacity:.15}61.0%,100%{transform:scaleY(1);opacity:1}}.b23{animation-name:b23}
+.ok{animation:ok 9s infinite}@keyframes ok{0%,6%{opacity:1}8%,72%{opacity:.35}78%,100%{opacity:1}}}</style>
+<rect x=".5" y=".5" width="879" height="329" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="24" y="34" font-size="16" font-weight="600" text-anchor="start" fill="#1f2328">Predict what is already known, keep only the difference</text>
+<rect x="24" y="52" width="254" height="118" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/>
+<path d="M36.0 100.9L46.0 84.2L56.0 78.6L66.0 85.2L76.0 96.1L86.0 103.2L96.0 105.1L106.0 108.2L116.0 118.4L126.0 133.6L136.0 144.8L146.0 143.4L156.0 130.1L166.0 113.7L176.0 103.5L186.0 100.9L196.0 99.7L206.0 93.8L216.0 84.7L226.0 80.5L236.0 88.3L246.0 106.2L256.0 124.6L266.0 133.9" fill="none" stroke="#0969da" stroke-width="2.2"/>
+<path d="M36.0 102.1L46.0 84.6L56.0 74.8L66.0 89.2L76.0 97.0L86.0 98.2L96.0 108.6L106.0 109.1L116.0 116.0L126.0 134.9L136.0 143.5L146.0 145.4L156.0 130.3L166.0 109.5L176.0 107.8L186.0 101.5L196.0 95.0L206.0 97.1L216.0 85.2L226.0 78.9L236.0 89.2L246.0 104.5L256.0 127.3L266.0 133.8" fill="none" stroke="#818b98" stroke-width="1.6" stroke-dasharray="4 3"/>
+<path class="scan" d="M36 58V164" stroke="#bc4c00" stroke-width="1.6" opacity="0"/>
+<path d="M36 189H58" stroke="#0969da" stroke-width="2.2"/>
+<text x="64" y="193" font-size="12" font-weight="400" text-anchor="start" fill="#59636e">data</text>
+<path d="M112 189H134" stroke="#818b98" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="140" y="193" font-size="12" font-weight="400" text-anchor="start" fill="#59636e">prediction</text>
+<path class="dash" d="M286 111H318" fill="none" stroke="#818b98" stroke-width="1.8"/><path d="M326 111l-9 -5v10z" fill="#818b98"/>
+<rect x="334" y="52" width="254" height="118" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect class="b b0" x="343.0" y="109.8" width="6" height="2.4" rx="1" fill="#bc4c00"/>
+<rect class="b b1" x="353.0" y="110.0" width="6" height="2.0" rx="1" fill="#bc4c00"/>
+<rect class="b b2" x="363.0" y="107.1" width="6" height="7.7" rx="1" fill="#bc4c00"/>
+<rect class="b b3" x="373.0" y="107.0" width="6" height="8.0" rx="1" fill="#bc4c00"/>
+<rect class="b b4" x="383.0" y="110.0" width="6" height="2.0" rx="1" fill="#bc4c00"/>
+<rect class="b b5" x="393.0" y="106.0" width="6" height="10.0" rx="1" fill="#bc4c00"/>
+<rect class="b b6" x="403.0" y="107.5" width="6" height="6.9" rx="1" fill="#bc4c00"/>
+<rect class="b b7" x="413.0" y="110.0" width="6" height="2.0" rx="1" fill="#bc4c00"/>
+<rect class="b b8" x="423.0" y="108.6" width="6" height="4.7" rx="1" fill="#bc4c00"/>
+<rect class="b b9" x="433.0" y="109.7" width="6" height="2.5" rx="1" fill="#bc4c00"/>
+<rect class="b b10" x="443.0" y="109.7" width="6" height="2.5" rx="1" fill="#bc4c00"/>
+<rect class="b b11" x="453.0" y="109.0" width="6" height="4.0" rx="1" fill="#bc4c00"/>
+<rect class="b b12" x="463.0" y="110.0" width="6" height="2.0" rx="1" fill="#bc4c00"/>
+<rect class="b b13" x="473.0" y="106.8" width="6" height="8.4" rx="1" fill="#bc4c00"/>
+<rect class="b b14" x="483.0" y="106.7" width="6" height="8.7" rx="1" fill="#bc4c00"/>
+<rect class="b b15" x="493.0" y="110.0" width="6" height="2.0" rx="1" fill="#bc4c00"/>
+<rect class="b b16" x="503.0" y="106.3" width="6" height="9.4" rx="1" fill="#bc4c00"/>
+<rect class="b b17" x="513.0" y="107.7" width="6" height="6.5" rx="1" fill="#bc4c00"/>
+<rect class="b b18" x="523.0" y="110.0" width="6" height="2.0" rx="1" fill="#bc4c00"/>
+<rect class="b b19" x="533.0" y="109.4" width="6" height="3.1" rx="1" fill="#bc4c00"/>
+<rect class="b b20" x="543.0" y="110.0" width="6" height="2.0" rx="1" fill="#bc4c00"/>
+<rect class="b b21" x="553.0" y="109.2" width="6" height="3.5" rx="1" fill="#bc4c00"/>
+<rect class="b b22" x="563.0" y="108.3" width="6" height="5.5" rx="1" fill="#bc4c00"/>
+<rect class="b b23" x="573.0" y="110.0" width="6" height="2.0" rx="1" fill="#bc4c00"/>
+<text x="461" y="193" font-size="12" font-weight="400" text-anchor="middle" fill="#59636e">difference: small, so it takes few bits</text>
+<path class="dash" d="M596 111H628" fill="none" stroke="#818b98" stroke-width="1.8"/><path d="M636 111l-9 -5v10z" fill="#818b98"/>
+<rect class="ok" x="644" y="52" width="212" height="118" rx="6" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="750" y="92" font-size="13" font-weight="400" text-anchor="middle" fill="#1f2328">prediction + difference</text>
+<text x="750" y="114" font-size="14.5" font-weight="600" text-anchor="middle" fill="#1f2328">= original data</text>
+<text x="750" y="136" font-size="13" font-weight="400" text-anchor="middle" fill="#1f2328">bit for bit</text>
+<path d="M24 214H856" stroke="#d1d9e0"/>
+<text x="24" y="238" font-size="12" font-weight="400" text-anchor="start" fill="#59636e">Where the prediction comes from</text>
+<rect x="24" y="250" width="199" height="64" rx="6" fill="#ddf4ff" stroke="#0969da"/>
+<text x="34" y="270" font-size="13.5" font-weight="600" text-anchor="start" fill="#1f2328">mlcodec</text>
+<text x="34" y="288" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">the base model or</text>
+<text x="34" y="304" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">the previous checkpoint</text>
+<rect x="235" y="250" width="199" height="64" rx="6" fill="#ddf4ff" stroke="#0969da"/>
+<text x="245" y="270" font-size="13.5" font-weight="600" text-anchor="start" fill="#1f2328">mlcodec-replay</text>
+<text x="245" y="288" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">the optimizer's own</text>
+<text x="245" y="304" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">arithmetic, repeated</text>
+<rect x="446" y="250" width="199" height="64" rx="6" fill="#ddf4ff" stroke="#0969da"/>
+<text x="456" y="270" font-size="13.5" font-weight="600" text-anchor="start" fill="#1f2328">ffmpeg-dcx</text>
+<text x="456" y="288" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">the previous frame, earlier</text>
+<text x="456" y="304" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">samples, nearby values</text>
+<rect x="657" y="250" width="199" height="64" rx="6" fill="#ddf4ff" stroke="#0969da"/>
+<text x="667" y="270" font-size="13.5" font-weight="600" text-anchor="start" fill="#1f2328">dsc-core</text>
+<text x="667" y="288" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">same idea in training: a shared</text>
+<text x="667" y="304" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">prompt is computed once</text>
+</svg>

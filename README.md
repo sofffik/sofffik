@@ -3,6 +3,11 @@
 **Data and machine learning architect with a background in statistics.** I build lossless compression and memory-efficient
 training tools for machine learning, video and audio. The tools are written in C, Python and CUDA.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./idea-dark.svg">
+  <img src="./idea-light.svg" width="880" alt="The common idea of the projects: predict what is already known and keep only the difference. Prediction plus difference gives the original data, bit for bit. mlcodec predicts from the base model or the previous checkpoint, mlcodec-replay from the optimizer arithmetic, ffmpeg-dcx from the previous frame, earlier samples and nearby values; dsc-core computes a shared prompt once.">
+</picture>
+
 ## Projects
 
 | Project | Purpose | Key result |
@@ -13,6 +18,8 @@ training tools for machine learning, video and audio. The tools are written in C
 | [**ffmpeg-dcx**](https://github.com/sofffik/ffmpeg-dcx) | Lossless video, audio and float depth codecs for FFmpeg | Video **9 % smaller** than FFV1, decoded 3-9 times faster |
 
 `pip install mlcodec`
+
+The repositories whose names end in `-runner` only run automated benchmarks.
 
 ## More results
 
