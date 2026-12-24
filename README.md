@@ -2,6 +2,8 @@
 
 **I design and build data and AI systems, from the mathematics to the working product.** 25 years in data, end to end. I am also a mother of four.
 
+**Open projects:** [mlcodec](#mlcodec) · [mlcodec-gguf](#mlcodec-gguf) · [mlcodec-versions](#mlcodec-versions) · [textkv](#textkv) · [mlcodec-replay](#mlcodec-replay) · [mlcodec-robotics](#mlcodec-robotics) · [mlcodec-auto](#mlcodec-auto) · [dsc-core](#dsc-core) · [ffmpeg-dcx](#codecs)
+
 ## What I build
 
 <picture>
@@ -187,7 +189,18 @@ The second codec for pictures. dcx was built for 32-bit float depth maps and als
 alone, so any frame opens without the others. The encoder tries three ways to predict a value from its neighbours and keeps the
 best one for each frame. For ordinary video, dcxv gives smaller files, because it also uses the previous frames.
 
-Model weights and checkpoints are the subject of **mlcodec** below, and GGUF files of **mlcodec-gguf**.
+### Codecs for AI models and robots
+
+| Codec | What it makes smaller |
+|---|---|
+| [**mlcodec**](#mlcodec) | Model weights and training checkpoints |
+| [**mlcodec-gguf**](#mlcodec-gguf) | Many GGUF quants of one model |
+| [**mlcodec-versions**](#mlcodec-versions) | Many fine-tunes of one model on one GPU |
+| [**textkv**](#textkv) | The KV cache of long texts, 64 times (lossy) |
+| [**mlcodec-replay**](#mlcodec-replay) | Every step of a training run |
+| [**mlcodec-robotics**](#mlcodec-robotics) | Robot datasets; SmolVLA trains faster |
+
+Each name leads to its description and animation on this page.
 
 ## Models and research
 
