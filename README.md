@@ -2,7 +2,7 @@
 
 **I design and build data and AI systems, from the mathematics to the working product.** 25 years in data, end to end. I am also a mother of four.
 
-**Open projects:** [mlcodec](#mlcodec) · [mlcodec-gguf](#mlcodec-gguf) · [mlcodec-versions](#mlcodec-versions) · [textkv](#textkv) · [mlcodec-replay](#mlcodec-replay) · [mlcodec-robotics](#mlcodec-robotics) · [mlcodec-auto](#mlcodec-auto) · [dsc-core](#dsc-core) · [ffmpeg-dcx](#codecs)
+**Open projects:** [mlcodec](#user-content-mlcodec) · [mlcodec-gguf](#user-content-mlcodec-gguf) · [mlcodec-versions](#user-content-mlcodec-versions) · [textkv](#user-content-textkv) · [mlcodec-replay](#user-content-mlcodec-replay) · [mlcodec-robotics](#user-content-mlcodec-robotics) · [mlcodec-auto](#user-content-mlcodec-auto) · [dsc-core](#user-content-dsc-core) · [ffmpeg-dcx](#user-content-codecs)
 
 ## What I build
 
@@ -193,12 +193,12 @@ best one for each frame. For ordinary video, dcxv gives smaller files, because i
 
 | Codec | What it makes smaller |
 |---|---|
-| [**mlcodec**](#mlcodec) | Model weights and training checkpoints |
-| [**mlcodec-gguf**](#mlcodec-gguf) | Many GGUF quants of one model |
-| [**mlcodec-versions**](#mlcodec-versions) | Many fine-tunes of one model on one GPU |
-| [**textkv**](#textkv) | The KV cache of long texts, 64 times (lossy) |
-| [**mlcodec-replay**](#mlcodec-replay) | Every step of a training run |
-| [**mlcodec-robotics**](#mlcodec-robotics) | Robot datasets; SmolVLA trains faster |
+| [**mlcodec**](#user-content-mlcodec) | Model weights and training checkpoints |
+| [**mlcodec-gguf**](#user-content-mlcodec-gguf) | Many GGUF quants of one model |
+| [**mlcodec-versions**](#user-content-mlcodec-versions) | Many fine-tunes of one model on one GPU |
+| [**textkv**](#user-content-textkv) | The KV cache of long texts, 64 times (lossy) |
+| [**mlcodec-replay**](#user-content-mlcodec-replay) | Every step of a training run |
+| [**mlcodec-robotics**](#user-content-mlcodec-robotics) | Robot datasets; SmolVLA trains faster |
 
 Each name leads to its description and animation on this page.
 
