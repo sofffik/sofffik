@@ -235,7 +235,10 @@ surfaces transferred from photographs; a language model with 124M parameters tra
 |---|---|---|
 | [**mlcodec**](https://github.com/sofffik/mlcodec) | Lossless compression of model weights, checkpoints, fine-tunes and GGUF repositories | 109 GB of public GGUF repositories reduced to **14.6 %**, given the original float weights; Hugging Face Xet: 81.3 %. BLOOM-176B checkpoints saved 1,000 steps apart: **32 %** |
 | [**mlcodec-gguf**](https://github.com/sofffik/mlcodec-gguf) | Many GGUF quants of one model kept as one small recipe, and a check of where a downloaded quant comes from | With the original weights and importance matrix: 7 repositories of 6.5-25.3 GB stored in **0.03-0.15 %** of their size |
+| [**mlcodec-versions**](https://github.com/sofffik/mlcodec-versions) | Many fine-tunes of one model on one GPU, switched in place, bit for bit | Four fine-tunes of SmolLM2-360M in **0.45 GB** instead of 2.89 GB, beside the live model; a switch takes 9-13 ms on an NVIDIA L4 |
+| [**textkv**](https://github.com/sofffik/textkv) | The KV cache of a long text in a small file, so that the model does not read the text again (lossy) | **64 times smaller**: 27.9 MB instead of 1.79 GB for 31,000 tokens on Qwen2.5-7B; LongBench 60.2 instead of 60.4 |
 | [**mlcodec-replay**](https://github.com/sofffik/mlcodec-replay) | Bit-exact rollback to any step of a PyTorch training run | **0.92 bytes** per parameter for each BF16 step, against 12 for a full checkpoint |
+| [**mlcodec-robotics**](https://github.com/sofffik/mlcodec-robotics) | Faster SmolVLA training in LeRobot, and lossless storage of robot datasets | A training step in **0.35 s** instead of 1.91 s on an NVIDIA L4, batch 64, with 5.4 instead of 14.4 GB of GPU memory |
 | [**mlcodec-auto**](https://github.com/sofffik/mlcodec-auto) | Finds the formulas that connect the columns of a table, from the numbers alone | **52 of 89** documented formulas named on 14 tables it had never seen; the published tools Virtual and TaCLe: 16 and 13. First unseen test: 31 of 118 |
 | [**dsc-core**](https://github.com/sofffik/dsc-core) | GRPO and full fine-tuning of language models on small GPUs | **1.9 times less** GPU memory for a GRPO step than the usual trainer with the same SGD update: 1.76 against 3.38 GiB |
 | [**ffmpeg-dcx**](https://github.com/sofffik/ffmpeg-dcx) | Lossless video, audio and float depth codecs for FFmpeg | Video files **5 % smaller** than FFV1 and 5-6 % smaller than x264 veryslow, on 14 clips in 1080p |
@@ -290,6 +293,38 @@ checks the SHA-256.
 - **Without the original weights:** 41-44 % for three quants of one model, measured on three models.
 - The original weights are not counted: they are needed again to unpack.
 
+### mlcodec-versions
+
+Several full fine-tunes of one model often do not fit on one card. mlcodec-versions keeps one live copy of the weights and stores
+every fine-tune as its whole-number difference from the base. A switch takes the difference of A away and adds that of B in one
+pass. Whole numbers do not round, so every bit is right.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./versions-dark.svg">
+  <img src="./versions-light.svg" width="880" alt="Animation of one weight during a switch from fine-tune A to fine-tune B: 0x3c02 minus 2 gives the base, 0x3c00, and the base plus minus 1 gives 0x3bff, the weight of B. Four fine-tunes of SmolLM2-360M take 2.89 GB as full copies and 0.45 GB packed.">
+</picture>
+
+- **SmolLM2-360M, four fine-tunes:** 0.45 instead of 2.89 GB; a switch in 9-13 ms, against 59 ms for uploading a full copy when needed.
+- **Qwen2.5-1.5B, four fine-tunes:** 4.58 instead of 12.35 GB; 48-57 ms against 250 ms.
+- It saves memory and is not the fastest way to switch: a full copy uploaded ahead of time takes 6.2 and 26.8 ms.
+- Models of 7B and more were not measured.
+
+### textkv
+
+Before a language model answers a question about a long text, it reads the text and builds notes for every word, the KV cache.
+textkv predicts most of the cache from the text itself, by running the first layers of the model again, and stores only the
+rounded difference.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./textkv-dark.svg">
+  <img src="./textkv-light.svg" width="880" alt="Animation of textkv. Saving: the model reads the text once, the notes of the later layers are also predicted from the first layers, and only the difference is stored next to the text. Loading: the first layers run again, the prediction is repeated and the stored difference is added.">
+</picture>
+
+- **Size:** 27.9 MB instead of 1.79 GB for a text of 31,000 tokens on Qwen2.5-7B.
+- **Quality at 64 times smaller:** LongBench 60.2 instead of 60.4, on 400 prompts, measured with the research code. At 128 times: 58.7.
+- **Loading:** 7.3-9.1 times faster than reading the text again, for 11,700-31,200 tokens on an NVIDIA L4.
+- It is lossy, and an early version: one model was measured at full size.
+
 ### mlcodec-replay
 
 <picture>
@@ -304,6 +339,23 @@ breaks. Replay goes back to step 100, where the weights and the optimizer are th
   <source media="(prefers-color-scheme: dark)" srcset="./go-back-dark.svg">
   <img src="./go-back-light.svg" width="880" alt="Animation of a real run in four steps: train as usual with run.record(); after step 110 training breaks; run.restore(100) goes back; run.branch trains on with the old learning rate.">
 </picture>
+
+### mlcodec-robotics
+
+SmolVLA is a model that controls a robot from camera pictures and a sentence. In its usual training the vision model is frozen, yet
+it computes the same pictures again in every step. mlcodec-robotics computes them once and stores the result. It also packs robot
+datasets without losing a bit, and training reads the packed folder directly.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./robotics-dark.svg">
+  <img src="./robotics-light.svg" width="880" alt="Animation at measured speed. LeRobot decodes video and runs the vision model, the language model and the action expert in every SmolVLA training step: 1.91 seconds a step and 14.4 GB on the card. With stored features 0.35 seconds and 5.4 GB, with stored keys 0.23 seconds.">
+</picture>
+
+- **Training step:** 0.35 s instead of 1.91 s with the same printed losses; 0.23 s when the frozen language model is stored too, rounded
+  to 2 bits. One run each on an NVIDIA L4 at batch 64; at batch 8 it is 1.5 times faster.
+- **Numbers of a dataset** (joint angles, commands, forces): 0.6-80 % smaller than the best rival on 12 of 12 public sets.
+- The trained policy was judged by its loss, not yet in a simulator or on a robot.
+- Datasets of mp4 video hardly shrink, by 0.4 %.
 
 ### mlcodec-auto
 
@@ -351,6 +403,6 @@ for it has cost.
 ## Licensing
 
 dsc-core is open source under Apache-2.0, and ffmpeg-dcx under GPL-2.0-or-later or a commercial licence. mlcodec,
-mlcodec-gguf, mlcodec-replay and mlcodec-auto are free for noncommercial use. For commercial licences, open an issue in the project's repository.
+mlcodec-gguf, mlcodec-versions, mlcodec-replay, mlcodec-robotics, mlcodec-auto and textkv are free for noncommercial use. For commercial licences, open an issue in the project's repository.
 
 <sub>Code is written with AI coding assistants under my direction.</sub>
