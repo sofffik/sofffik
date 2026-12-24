@@ -194,7 +194,7 @@ best one for each frame. For ordinary video, dcxv gives smaller files, because i
 | Codec | What it makes smaller |
 |---|---|
 | [**mlcodec**](#user-content-mlcodec) | Model weights and training checkpoints |
-| [**mlcodec-gguf**](#user-content-mlcodec-gguf) | Many GGUF quants of one model |
+| [**mlcodec-gguf**](#user-content-mlcodec-gguf) | Many rounded versions (GGUF) of one model |
 | [**mlcodec-versions**](#user-content-mlcodec-versions) | Many fine-tunes of one model on one GPU |
 | [**textkv**](#user-content-textkv) | The KV cache of long texts, 64 times (lossy) |
 | [**mlcodec-replay**](#user-content-mlcodec-replay) | Every step of a training run |
@@ -247,7 +247,7 @@ surfaces transferred from photographs; a language model with 124M parameters tra
 | Project | Purpose | Key result |
 |---|---|---|
 | [**mlcodec**](https://github.com/sofffik/mlcodec) | Lossless compression of model weights, checkpoints, fine-tunes and GGUF repositories | 109 GB of public GGUF repositories reduced to **14.6 %**, given the original float weights; Hugging Face Xet: 81.3 %. BLOOM-176B checkpoints saved 1,000 steps apart: **32 %** |
-| [**mlcodec-gguf**](https://github.com/sofffik/mlcodec-gguf) | Many GGUF quants of one model kept as one small recipe, and a check of where a downloaded quant comes from | With the original weights and importance matrix: 7 repositories of 6.5-25.3 GB stored in **0.03-0.15 %** of their size |
+| [**mlcodec-gguf**](https://github.com/sofffik/mlcodec-gguf) | Many rounded versions (GGUF) of one language model kept as one small recipe, and a check of where a downloaded file comes from | With the original weights and importance matrix: 7 repositories of 6.5-25.3 GB stored in **0.03-0.15 %** of their size |
 | [**mlcodec-versions**](https://github.com/sofffik/mlcodec-versions) | Many fine-tunes of one model on one GPU, switched in place, bit for bit | Four fine-tunes of SmolLM2-360M in **0.45 GB** instead of 2.89 GB, beside the live model; a switch takes 9-13 ms on an NVIDIA L4 |
 | [**textkv**](https://github.com/sofffik/textkv) | The KV cache of a long text in a small file, so that the model does not read the text again (lossy) | **64 times smaller**: 27.9 MB instead of 1.79 GB for 31,000 tokens on Qwen2.5-7B; LongBench 60.2 instead of 60.4 |
 | [**mlcodec-replay**](https://github.com/sofffik/mlcodec-replay) | Bit-exact rollback to any step of a PyTorch training run | **0.92 bytes** per parameter for each BF16 step, against 12 for a full checkpoint |
@@ -291,20 +291,25 @@ from the one before. The weights and the optimizer state come back bit for bit.
 
 ### mlcodec-gguf
 
-The GGUF part of mlcodec as a package of its own, for people who keep, publish or check many quants of one model. A quant such as
-`Q4_K_M` was computed from the original weights by the quantiser of llama.cpp. mlcodec-gguf runs that quantiser again, compares the
-result with the file and stores only the differences as a recipe. To unpack, it repeats the work, applies the differences and
-checks the SHA-256.
+To run a language model on a normal computer, people round its numbers, and the file gets several times smaller. One model is
+usually published in many such versions. Files of this kind are called GGUF, and the versions have names such as `Q8_0`, `Q6_K` and `Q4_K_M`.
+Together they often take tens of gigabytes.
+
+All these versions were calculated from the same original model. So mlcodec-gguf does not keep the files. It repeats the calculation,
+compares the result with the real file and keeps only a recipe: the settings and the numbers that came out differently. When you need a
+file, it is calculated again, byte for byte the same.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./gguf-dark.svg">
-  <img src="./gguf-light.svg" width="880" alt="Pack: the quantiser runs again on the original weights, the result is compared with the quant files, and the differences are stored as a recipe. Unpack: the quantiser runs on the same weights, the differences are applied, the SHA-256 is checked, and the same files come back.">
+  <img src="./gguf-light.svg" width="880" alt="The file Q4_K_M is a row of numbers. The same numbers are calculated again from the original model, and only two come out differently. The recipe keeps those two. To get the file back, the numbers are calculated again and the two are put in: the same file, byte for byte. Real example: two files of 1829.5 MB become a recipe of 4.0 MB. The original model is needed and not counted.">
 </picture>
 
-- **With the original weights and the importance matrix:** 0.03-0.15 % of the size on 7 whole repositories.
-- **With the original weights only:** 14.6 % together on 11 public repositories, 109 GB.
-- **Without the original weights:** 41-44 % for three quants of one model, measured on three models.
-- The original weights are not counted: they are needed again to unpack.
+- **Who needs it:** people who keep or publish many versions of one model, or want to check whether a downloaded file was really made from the
+  published model.
+- **You need the original model** to get the files back. Its size is not counted in the numbers below.
+- **Best case,** when you also have the importance matrix (a small file that some authors use for rounding): 0.03-0.15 % of the size on 7 whole repositories.
+- **With the original model only:** 14.6 % together on 11 public repositories, 109 GB.
+- **Without the original model:** 41-44 % for three versions of one model, measured on three models.
 
 ### mlcodec-versions
 
