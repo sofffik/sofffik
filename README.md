@@ -187,7 +187,7 @@ The second codec for pictures. dcx was built for 32-bit float depth maps and als
 alone, so any frame opens without the others. The encoder tries three ways to predict a value from its neighbours and keeps the
 best one for each frame. For ordinary video, dcxv gives smaller files, because it also uses the previous frames.
 
-Model weights, checkpoints and GGUF files are the subject of **mlcodec** below.
+Model weights and checkpoints are the subject of **mlcodec** below, and GGUF files of **mlcodec-gguf**.
 
 ## Models and research
 
@@ -234,12 +234,13 @@ surfaces transferred from photographs; a language model with 124M parameters tra
 | Project | Purpose | Key result |
 |---|---|---|
 | [**mlcodec**](https://github.com/sofffik/mlcodec) | Lossless compression of model weights, checkpoints, fine-tunes and GGUF repositories | 109 GB of public GGUF repositories reduced to **14.6 %**, given the original float weights; Hugging Face Xet: 81.3 %. BLOOM-176B checkpoints saved 1,000 steps apart: **32 %** |
+| [**mlcodec-gguf**](https://github.com/sofffik/mlcodec-gguf) | Many GGUF quants of one model kept as one small recipe, and a check of where a downloaded quant comes from | With the original weights and importance matrix: 7 repositories of 6.5-25.3 GB stored in **0.03-0.15 %** of their size |
 | [**mlcodec-replay**](https://github.com/sofffik/mlcodec-replay) | Bit-exact rollback to any step of a PyTorch training run | **0.92 bytes** per parameter for each BF16 step, against 12 for a full checkpoint |
 | [**mlcodec-auto**](https://github.com/sofffik/mlcodec-auto) | Finds the formulas that connect the columns of a table, from the numbers alone | **52 of 89** documented formulas named on 14 tables it had never seen; the published tools Virtual and TaCLe: 16 and 13. First unseen test: 31 of 118 |
 | [**dsc-core**](https://github.com/sofffik/dsc-core) | GRPO and full fine-tuning of language models on small GPUs | **1.9 times less** GPU memory for a GRPO step than the usual trainer with the same SGD update: 1.76 against 3.38 GiB |
 | [**ffmpeg-dcx**](https://github.com/sofffik/ffmpeg-dcx) | Lossless video, audio and float depth codecs for FFmpeg | Video files **5 % smaller** than FFV1 and 5-6 % smaller than x264 veryslow, on 14 clips in 1080p |
 
-`pip install mlcodec`
+`pip install mlcodec` · `pip install mlcodec-gguf`
 
 The repositories whose names end in `-runner` only run automated benchmarks.
 
@@ -271,6 +272,23 @@ from the one before. The weights and the optimizer state come back bit for bit.
 - **Full training checkpoint with AdamW state:** 29.5 % when saved after every step, 35.6 % after 10 steps, 41.5 % after 100
   (Pythia-70m).
 - To open a checkpoint you need the one it was stored against.
+
+### mlcodec-gguf
+
+The GGUF part of mlcodec as a package of its own, for people who keep, publish or check many quants of one model. A quant such as
+`Q4_K_M` was computed from the original weights by the quantiser of llama.cpp. mlcodec-gguf runs that quantiser again, compares the
+result with the file and stores only the differences as a recipe. To unpack, it repeats the work, applies the differences and
+checks the SHA-256.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./gguf-dark.svg">
+  <img src="./gguf-light.svg" width="880" alt="Pack: the quantiser runs again on the original weights, the result is compared with the quant files, and the differences are stored as a recipe. Unpack: the quantiser runs on the same weights, the differences are applied, the SHA-256 is checked, and the same files come back.">
+</picture>
+
+- **With the original weights and the importance matrix:** 0.03-0.15 % of the size on 7 whole repositories.
+- **With the original weights only:** 14.6 % together on 11 public repositories, 109 GB.
+- **Without the original weights:** 41-44 % for three quants of one model, measured on three models.
+- The original weights are not counted: they are needed again to unpack.
 
 ### mlcodec-replay
 
@@ -333,6 +351,6 @@ for it has cost.
 ## Licensing
 
 dsc-core is open source under Apache-2.0, and ffmpeg-dcx under GPL-2.0-or-later or a commercial licence. mlcodec,
-mlcodec-replay and mlcodec-auto are free for noncommercial use. For commercial licences, open an issue in the project's repository.
+mlcodec-gguf, mlcodec-replay and mlcodec-auto are free for noncommercial use. For commercial licences, open an issue in the project's repository.
 
 <sub>Code is written with AI coding assistants under my direction.</sub>
